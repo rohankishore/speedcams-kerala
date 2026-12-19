@@ -3,7 +3,7 @@
 
 Usage: python scripts/import_govt_csv.py data/raw/tvm_govt_list.csv
 
-Expected columns: official_id,district,name,lat,lon,notes
+Expected columns: official_id,district,name,lat,lon,system_type,notes
 Safe to re-run: rows whose official_id already exists are skipped.
 New rows get status "unverified" until someone confirms them on the ground.
 """
@@ -34,9 +34,15 @@ def main(csv_path):
         counters[code] = max(counters.get(code, 0), int(f["properties"]["id"].split("-")[2]))
 
     added = 0
+    skipped = 0
     with open(csv_path, newline="", encoding="utf-8") as fh:
         for row in csv.DictReader(fh):
             if row["official_id"] in known:
+                continue
+            # Scope is AI cameras only for now. Other systems (PVDS = parking,
+            # SVDS = speed) stay in the raw CSV but are not imported.
+            if row.get("system_type", "AI Camera").strip() != "AI Camera":
+                skipped += 1
                 continue
             code = DISTRICT_CODES[row["district"].strip()]
             counters[code] = counters.get(code, 0) + 1
@@ -63,7 +69,7 @@ def main(csv_path):
             added += 1
 
     GEOJSON.write_text(json.dumps(fc, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
-    print(f"Added {added} cameras, {len(feats)} total")
+    print(f"Added {added} cameras, skipped {skipped} non-AI rows, {len(feats)} total")
 
 
 if __name__ == "__main__":

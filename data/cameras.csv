@@ -15,10 +15,662 @@ KL-TVM-0013,KL-KEL-KMVD-50-AICS-01-13,Vellayani Jn_2,8.4590994,76.9974916,ai_enf
 KL-TVM-0014,KL-KEL-KMVD-50-AICS-01-14,Manacaud Jn,8.4719437,76.9481288,ai_enforcement,,,,,Thiruvananthapuram,unverified,govt_list,,2026-12-20,
 KL-TVM-0015,KL-KEL-KMVD-50-AICS-01-15,Eenjakkal_1,8.4805714,76.935144,ai_enforcement,,,,,Thiruvananthapuram,unverified,govt_list,,2026-12-20,
 KL-TVM-0016,KL-KEL-KMVD-50-AICS-01-16,Eenjakkal_2,8.4807817,76.9359144,ai_enforcement,,,,,Thiruvananthapuram,unverified,govt_list,,2026-12-20,
-KL-TVM-0017,KL-KEL-KMVD-50-AICS-01-17,"Killipalam, near PRS hospital",8.4813394,76.9595876,ai_enforcement,,,,,Thiruvananthapuram,unverified,govt_list,,2026-12-20,
+KL-TVM-0017,KL-KEL-KMVD-50-AICS-01-17,"Killipalam, near PRS hopspital",8.4813394,76.9595876,ai_enforcement,,,,,Thiruvananthapuram,unverified,govt_list,,2026-12-20,
 KL-TVM-0018,KL-KEL-KMVD-50-AICS-01-18,Killipalam,8.4815023,76.9582123,ai_enforcement,,,,,Thiruvananthapuram,unverified,govt_list,,2026-12-20,
-KL-TVM-0019,KL-KEL-KMVD-50-AICS-01-19,Power house road,8.4849944,76.952989,ai_enforcement,,,,,Thiruvananthapuram,unverified,govt_list,,2026-12-20,Row highlighted red in the source table; meaning unknown
+KL-TVM-0019,KL-KEL-KMVD-50-AICS-01-19,Power house road,8.4849944,76.952989,ai_enforcement,,,,,Thiruvananthapuram,unverified,govt_list,,2026-12-20,
 KL-TVM-0020,KL-KEL-KMVD-50-AICS-01-20,East fort stretch,8.485964,76.9478151,ai_enforcement,,,,,Thiruvananthapuram,unverified,govt_list,,2026-12-20,
 KL-TVM-0021,KL-KEL-KMVD-50-AICS-01-21,Thambanoor,8.4870139,76.9521384,ai_enforcement,,,,,Thiruvananthapuram,unverified,govt_list,,2026-12-20,
 KL-TVM-0022,KL-KEL-KMVD-50-AICS-01-22,Malayinkeezh,8.4875062,77.0364776,ai_enforcement,,,,,Thiruvananthapuram,unverified,govt_list,,2026-12-20,
 KL-TVM-0023,KL-KEL-KMVD-50-AICS-01-23,Kaithamukk,8.4895629,76.9401949,ai_enforcement,,,,,Thiruvananthapuram,unverified,govt_list,,2026-12-20,
+KL-TVM-0024,KL-KEL-KMVD-50-AICS-01-25,Poojapura,8.4910375,76.9738924,ai_enforcement,,,,,Thiruvananthapuram,unverified,govt_list,,2026-12-20,
+KL-TVM-0025,KL-KEL-KMVD-50-AICS-01-26,All saints,8.4946185,76.9098068,ai_enforcement,,,,,Thiruvananthapuram,unverified,govt_list,,2026-12-20,
+KL-TVM-0026,KL-KEL-KMVD-50-AICS-01-27,All saints_2,8.4949548,76.9094313,ai_enforcement,,,,,Thiruvananthapuram,unverified,govt_list,,2026-12-20,
+KL-TVM-0027,KL-KEL-KMVD-50-AICS-01-28,Pettah,8.4952048,76.9275781,ai_enforcement,,,,,Thiruvananthapuram,unverified,govt_list,,2026-12-20,
+KL-TVM-0028,KL-KEL-KMVD-50-AICS-01-29,Vettukadu,8.4965309,76.8987359,ai_enforcement,,,,,Thiruvananthapuram,unverified,govt_list,,2026-12-20,
+KL-TVM-0029,KL-KEL-KMVD-50-AICS-01-32,AKG center,8.5004062,76.9461896,ai_enforcement,,,,,Thiruvananthapuram,unverified,govt_list,,2026-12-20,
+KL-TVM-0030,KL-KEL-KMVD-50-AICS-01-33,Mangattukadav,8.5004297,77.0062457,ai_enforcement,,,,,Thiruvananthapuram,unverified,govt_list,,2026-12-20,
+KL-TVM-0031,KL-KEL-KMVD-50-AICS-01-34,"Vazhuthacaud, WC jn",8.5004554,76.9582906,ai_enforcement,,,,,Thiruvananthapuram,unverified,govt_list,,2026-12-20,
+KL-TVM-0032,KL-KEL-KMVD-50-AICS-01-35,"Palayam, near AKG center",8.5006575,76.9462828,ai_enforcement,,,,,Thiruvananthapuram,unverified,govt_list,,2026-12-20,
+KL-TVM-0033,KL-KEL-KMVD-50-AICS-01-38,Kattakada_3,8.5023271,77.0718469,ai_enforcement,,,,,Thiruvananthapuram,unverified,govt_list,,2026-12-20,
+KL-TVM-0034,KL-KEL-KMVD-50-AICS-01-39,Edapazhanji Bridge,8.5045791,76.9705438,ai_enforcement,,,,,Thiruvananthapuram,unverified,govt_list,,2026-12-20,
+KL-TVM-0035,KL-KEL-KMVD-50-AICS-01-40,Kattakada_1,8.5060175,77.079171,ai_enforcement,,,,,Thiruvananthapuram,unverified,govt_list,,2026-12-20,
+KL-TVM-0036,KL-KEL-KMVD-50-AICS-01-41,Kattakada_2,8.5074106,77.0869781,ai_enforcement,,,,,Thiruvananthapuram,unverified,govt_list,,2026-12-20,
+KL-TVM-0037,KL-KEL-KMVD-50-AICS-01-42,Kundamankadavu_2,8.5088349,77.0033788,ai_enforcement,,,,,Thiruvananthapuram,unverified,govt_list,,2026-12-20,
+KL-TVM-0038,KL-KEL-KMVD-50-AICS-01-43,Kundamankadavu_1,8.509155,77.0048124,ai_enforcement,,,,,Thiruvananthapuram,unverified,govt_list,,2026-12-20,
+KL-TVM-0039,KL-KEL-KMVD-50-AICS-01-44,Veli,8.5123626,76.8908583,ai_enforcement,,,,,Thiruvananthapuram,unverified,govt_list,,2026-12-20,
+KL-TVM-0040,KL-KEL-KMVD-50-AICS-01-46,Venpalavattom near KIMS,8.5140597,76.913645,ai_enforcement,,,,,Thiruvananthapuram,unverified,govt_list,,2026-12-20,
+KL-TVM-0041,KL-KEL-KMVD-50-AICS-01-47,"Venpalavattam, Poonthi road",8.5141757,76.9136729,ai_enforcement,,,,,Thiruvananthapuram,unverified,govt_list,,2026-12-20,
+KL-TVM-0042,KL-KEL-KMVD-50-AICS-01-48,Vilappilsala,8.5218664,77.0346773,ai_enforcement,,,,,Thiruvananthapuram,unverified,govt_list,,2026-12-20,
+KL-TVM-0043,KL-KEL-KMVD-50-AICS-01-49,Pattom,8.5230483,76.9407198,ai_enforcement,,,,,Thiruvananthapuram,unverified,govt_list,,2026-12-20,
+KL-TVM-0044,KL-KEL-KMVD-50-AICS-01-50,"Kottamukk,Aakkulam",8.5230868,76.9122663,ai_enforcement,,,,,Thiruvananthapuram,unverified,govt_list,,2026-12-20,
+KL-TVM-0045,KL-KEL-KMVD-50-AICS-01-51,"Pulimood Jn, Vattiyoorkav",8.5235036,76.9862784,ai_enforcement,,,,,Thiruvananthapuram,unverified,govt_list,,2026-12-20,
+KL-TVM-0046,KL-KEL-KMVD-50-AICS-01-53,Kallikkaad,8.5294323,77.1232054,ai_enforcement,,,,,Thiruvananthapuram,unverified,govt_list,,2026-12-20,
+KL-TVM-0047,KL-KEL-KMVD-50-AICS-01-54,Ulloor,8.529678,76.9326316,ai_enforcement,,,,,Thiruvananthapuram,unverified,govt_list,,2026-12-20,
+KL-TVM-0048,KL-KEL-KMVD-50-AICS-01-56,Poovachal,8.5347751,77.0867638,ai_enforcement,,,,,Thiruvananthapuram,unverified,govt_list,,2026-12-20,
+KL-TVM-0049,KL-KEL-KMVD-50-AICS-01-57,Puliyarakonam,8.5354007,77.0161863,ai_enforcement,,,,,Thiruvananthapuram,unverified,govt_list,,2026-12-20,
+KL-TVM-0050,KL-KEL-KMVD-50-AICS-01-59,"Vazhayila, To Peroorkada",8.5426433,76.9711209,ai_enforcement,,,,,Thiruvananthapuram,unverified,govt_list,,2026-12-20,
+KL-TVM-0051,KL-KEL-KMVD-50-AICS-01-60,Nettayam,8.5437866,76.9876427,ai_enforcement,,,,,Thiruvananthapuram,unverified,govt_list,,2026-12-20,
+KL-TVM-0052,KL-KEL-KMVD-50-AICS-01-61,"Vazhayila, To Nedumangadu",8.5450854,76.9727058,ai_enforcement,,,,,Thiruvananthapuram,unverified,govt_list,,2026-12-20,
+KL-TVM-0053,KL-KEL-KMVD-50-AICS-01-62,Kottamughal_1,8.5521029,76.9423557,ai_enforcement,,,,,Thiruvananthapuram,unverified,govt_list,,2026-12-20,
+KL-TVM-0054,KL-KEL-KMVD-50-AICS-01-63,Kottamughal_2,8.5522066,76.9426095,ai_enforcement,,,,,Thiruvananthapuram,unverified,govt_list,,2026-12-20,
+KL-TVM-0055,KL-KEL-KMVD-50-AICS-01-64,"Mannanthala, Pothencode road",8.5607153,76.9434491,ai_enforcement,,,,,Thiruvananthapuram,unverified,govt_list,,2026-12-20,
+KL-TVM-0056,KL-KEL-KMVD-50-AICS-01-65,"Mannanthala, Peroorkada road",8.5607214,76.9434257,ai_enforcement,,,,,Thiruvananthapuram,unverified,govt_list,,2026-12-20,
+KL-TVM-0057,KL-KEL-KMVD-50-AICS-01-66,Paravankunnu Jn.,8.5678039,76.8733965,ai_enforcement,,,,,Thiruvananthapuram,unverified,govt_list,,2026-12-20,
+KL-TVM-0058,KL-KEL-KMVD-50-AICS-01-67,"Vettroad, towards Pothencode",8.5824067,76.8638977,ai_enforcement,,,,,Thiruvananthapuram,unverified,govt_list,,2026-12-20,
+KL-TVM-0059,KL-KEL-KMVD-50-AICS-01-68,"Vettroad, Pothencode road",8.5844392,76.8704745,ai_enforcement,,,,,Thiruvananthapuram,unverified,govt_list,,2026-12-20,
+KL-TVM-0060,KL-KEL-KMVD-50-AICS-01-69,Vattappara_1,8.5928899,76.9525046,ai_enforcement,,,,,Thiruvananthapuram,unverified,govt_list,,2026-12-20,
+KL-TVM-0061,KL-KEL-KMVD-50-AICS-01-70,Vattappara,8.5930096,76.9514364,ai_enforcement,,,,,Thiruvananthapuram,unverified,govt_list,,2026-12-20,
+KL-TVM-0062,KL-KEL-KMVD-50-AICS-01-71,"Nedumangad, Peroorkada road",8.6006022,76.9959209,ai_enforcement,,,,,Thiruvananthapuram,unverified,govt_list,,2026-12-20,
+KL-TVM-0063,KL-KEL-KMVD-50-AICS-01-72,"Nedumangadu, Kulavikkonam",8.6015071,77.0076317,ai_enforcement,,,,,Thiruvananthapuram,unverified,govt_list,,2026-12-20,
+KL-TVM-0064,KL-KEL-KMVD-50-AICS-01-73,"Nedumangadu, Ponmudi road",8.6078024,77.0054544,ai_enforcement,,,,,Thiruvananthapuram,unverified,govt_list,,2026-12-20,
+KL-TVM-0065,KL-KEL-KMVD-50-AICS-01-74,Nedumangadu,8.614673,76.9977609,ai_enforcement,,,,,Thiruvananthapuram,unverified,govt_list,,2026-12-20,
+KL-TVM-0066,KL-KEL-KMVD-50-AICS-01-75,Nedumangadu Vembayam road,8.6161716,76.9898788,ai_enforcement,,,,,Thiruvananthapuram,unverified,govt_list,,2026-12-20,
+KL-TVM-0067,KL-KEL-KMVD-50-AICS-01-76,"MC road, Venjaramood",8.6712494,76.9114421,ai_enforcement,,,,,Thiruvananthapuram,unverified,govt_list,,2026-12-20,
+KL-TVM-0068,KL-KEL-KMVD-50-AICS-01-77,Thandrampoyka,8.6871302,76.9067379,ai_enforcement,,,,,Thiruvananthapuram,unverified,govt_list,,2026-12-20,
+KL-TVM-0069,KL-KEL-KMVD-50-AICS-01-78,"Mama Moonnumukku, Attingal",8.6883583,76.8238267,ai_enforcement,,,,,Thiruvananthapuram,unverified,govt_list,,2026-12-20,
+KL-TVM-0070,KL-KEL-KMVD-50-AICS-01-79,"Kizhakkenalumukk, Attingal",8.6951859,76.817494,ai_enforcement,,,,,Thiruvananthapuram,unverified,govt_list,,2026-12-20,
+KL-TVM-0071,KL-KEL-KMVD-50-AICS-01-80,"Kacherinada, Attingal Jn",8.6981355,76.8136267,ai_enforcement,,,,,Thiruvananthapuram,unverified,govt_list,,2026-12-20,
+KL-TVM-0072,KL-KEL-KMVD-50-AICS-01-81,Alamcode Jn,8.72152,76.8128895,ai_enforcement,,,,,Thiruvananthapuram,unverified,govt_list,,2026-12-20,
+KL-TVM-0073,KL-KEL-KMVD-50-AICS-01-82,Karet,8.7273407,76.8983141,ai_enforcement,,,,,Thiruvananthapuram,unverified,govt_list,,2026-12-20,
+KL-TVM-0074,KL-KEL-KMVD-50-AICS-01-83,Varkala Sivagiri roundabout,8.7319773,76.7316021,ai_enforcement,,,,,Thiruvananthapuram,unverified,govt_list,,2026-12-20,
+KL-TVM-0075,KL-KEL-KMVD-50-AICS-01-84,Varkala Sivagiri roundabout_2,8.7320087,76.7316126,ai_enforcement,,,,,Thiruvananthapuram,unverified,govt_list,,2026-12-20,
+KL-TVM-0076,KL-KEL-KMVD-50-AICS-01-85,"Varkala, railway station road",8.7494784,76.7143884,ai_enforcement,,,,,Thiruvananthapuram,unverified,govt_list,,2026-12-20,
+KL-TVM-0077,KL-KEL-KMVD-50-AICS-01-86,"Varkala road, Kallambalam",8.7618969,76.7877894,ai_enforcement,,,,,Thiruvananthapuram,unverified,govt_list,,2026-12-20,
+KL-TVM-0078,KL-KEL-KMVD-50-AICS-01-87,Kilimanoor,8.7681143,76.8851514,ai_enforcement,,,,,Thiruvananthapuram,unverified,govt_list,,2026-12-20,
+KL-TVM-0079,KL-KEL-KMVD-50-AICS-01-88,Navaikulam_2,8.7961101,76.7691311,ai_enforcement,,,,,Thiruvananthapuram,unverified,govt_list,,2026-12-20,
+KL-TVM-0080,KL-KEL-KMVD-50-AICS-01-89,Navaikulam_1,8.7961348,76.7692244,ai_enforcement,,,,,Thiruvananthapuram,unverified,govt_list,,2026-12-20,
+KL-TVM-0081,KL-KEL-KMVD-50-AICS-01-90,"Kallambalam, Kilimanoor road",8.7964798,76.7688777,ai_enforcement,,,,,Thiruvananthapuram,unverified,govt_list,,2026-12-20,
+KL-KLM-0001,KL-KEL-KMVD-50-AICS-02-91,"Parippally Jn, Chadayamangalam road",8.8122447,76.7590673,ai_enforcement,,,,,Kollam,unverified,govt_list,,2026-12-20,
+KL-KLM-0002,KL-KEL-KMVD-50-AICS-02-92,"Parippally Jn, towards Paravoor",8.8125148,76.7585943,ai_enforcement,,,,,Kollam,unverified,govt_list,,2026-12-20,
+KL-KLM-0003,KL-KEL-KMVD-50-AICS-02-93,"Madathara Jn, Thenmala road",8.8178617,77.0146428,ai_enforcement,,,,,Kollam,unverified,govt_list,,2026-12-20,
+KL-KLM-0004,KL-KEL-KMVD-50-AICS-02-94,"Nilamel Jn, Parippally road",8.8236526,76.8811416,ai_enforcement,,,,,Kollam,unverified,govt_list,,2026-12-20,
+KL-KLM-0005,KL-KEL-KMVD-50-AICS-02-95,"Hospital Jn, Kadakkal, Kulathupuzha road",8.826195,76.917526,ai_enforcement,,,,,Kollam,unverified,govt_list,,2026-12-20,
+KL-KLM-0006,KL-KEL-KMVD-50-AICS-02-96,"Ooranvila, Chathannoor, bus stand Jn",8.8586276,76.7235559,ai_enforcement,,,,,Kollam,unverified,govt_list,,2026-12-20,
+KL-KLM-0007,KL-KEL-KMVD-50-AICS-02-97,"Thirumukk Jn, Chathannoor",8.8617743,76.7065132,ai_enforcement,,,,,Kollam,unverified,govt_list,,2026-12-20,
+KL-KLM-0008,KL-KEL-KMVD-50-AICS-02-98,"Kottiyam Jn, towards Kollam",8.8659031,76.671286,ai_enforcement,,,,,Kollam,unverified,govt_list,,2026-12-20,
+KL-KLM-0009,KL-KEL-KMVD-50-AICS-02-99,"Kottiyam Jn, Kannanalloor road",8.8660198,76.6709043,ai_enforcement,,,,,Kollam,unverified,govt_list,,2026-12-20,
+KL-KLM-0010,KL-KEL-KMVD-50-AICS-02-100,Chadayamangalam,8.8736165,76.8695075,ai_enforcement,,,,,Kollam,unverified,govt_list,,2026-12-20,
+KL-KLM-0011,KL-KEL-KMVD-50-AICS-02-101,"Oyoor Jn, Poyappally road",8.8747709,76.7738671,ai_enforcement,,,,,Kollam,unverified,govt_list,,2026-12-20,
+KL-KLM-0012,KL-KEL-KMVD-50-AICS-02-102,SN College Jn,8.8810515,76.6003846,ai_enforcement,,,,,Kollam,unverified,govt_list,,2026-12-20,
+KL-KLM-0013,KL-KEL-KMVD-50-AICS-02-103,"Kollam railway station, Karbala to Chinnakkada road",8.8856396,76.5966519,ai_enforcement,,,,,Kollam,unverified,govt_list,,2026-12-20,
+KL-KLM-0014,KL-KEL-KMVD-50-AICS-02-104,"Kannanalloor Jn, Kundara road",8.8949073,76.6819167,ai_enforcement,,,,,Kollam,unverified,govt_list,,2026-12-20,
+KL-KLM-0015,KL-KEL-KMVD-50-AICS-02-105,"Ayoor, Trivandrum road",8.8955354,76.8620022,ai_enforcement,,,,,Kollam,unverified,govt_list,,2026-12-20,
+KL-KLM-0016,KL-KEL-KMVD-50-AICS-02-106,"Mukhathala, Kollam road",8.8972983,76.6666695,ai_enforcement,,,,,Kollam,unverified,govt_list,,2026-12-20,
+KL-KLM-0017,KL-KEL-KMVD-50-AICS-02-107,Palakadavu,8.9024596,76.6204293,ai_enforcement,,,,,Kollam,unverified,govt_list,,2026-12-20,
+KL-KLM-0018,KL-KEL-KMVD-50-AICS-02-108,"Kulathooppuzha Jn, Madathara road",8.9038094,77.0574798,ai_enforcement,,,,,Kollam,unverified,govt_list,,2026-12-20,
+KL-KLM-0019,KL-KEL-KMVD-50-AICS-02-109,"Ramankulangara, Kollam road",8.9047572,76.5622133,ai_enforcement,,,,,Kollam,unverified,govt_list,,2026-12-20,
+KL-KLM-0020,KL-KEL-KMVD-50-AICS-02-110,"Pooyappally, Oyoor road",8.9065533,76.7623571,ai_enforcement,,,,,Kollam,unverified,govt_list,,2026-12-20,
+KL-KLM-0021,KL-KEL-KMVD-50-AICS-02-112,"Karikkod, Kundara road",8.9168397,76.6325294,ai_enforcement,,,,,Kollam,unverified,govt_list,,2026-12-20,
+KL-KLM-0022,KL-KEL-KMVD-50-AICS-02-114,"Vadakke Jn, Nedumoncavu",8.924849,76.7361317,ai_enforcement,,,,,Kollam,unverified,govt_list,,2026-12-20,
+KL-KLM-0023,KL-KEL-KMVD-50-AICS-02-115,"Anchal Jn, Kulathupuzha road",8.9274682,76.9133146,ai_enforcement,,,,,Kollam,unverified,govt_list,,2026-12-20,
+KL-KLM-0024,KL-KEL-KMVD-50-AICS-02-116,Sakthikulangara,8.9296026,76.5495661,ai_enforcement,,,,,Kollam,unverified,govt_list,,2026-12-20,
+KL-KLM-0025,KL-KEL-KMVD-50-AICS-02-117,Pavoor Vayal Jn,8.9367684,76.613282,ai_enforcement,,,,,Kollam,unverified,govt_list,,2026-12-20,
+KL-KLM-0026,KL-KEL-KMVD-50-AICS-02-118,Vettuthara Jn,8.9418012,76.5391648,ai_enforcement,,,,,Kollam,unverified,govt_list,,2026-12-20,
+KL-KLM-0027,KL-KEL-KMVD-50-AICS-02-119,Odanavattom,8.9450739,76.7718315,ai_enforcement,,,,,Kollam,unverified,govt_list,,2026-12-20,
+KL-KLM-0028,KL-KEL-KMVD-50-AICS-02-120,"Mukkada, Kundara road",8.9592251,76.6767568,ai_enforcement,,,,,Kollam,unverified,govt_list,,2026-12-20,
+KL-KLM-0029,KL-KEL-KMVD-50-AICS-02-121,Thenmala Jn Chenkotta road,8.967805,77.0704108,ai_enforcement,,,,,Kollam,unverified,govt_list,,2026-12-20,
+KL-KLM-0030,KL-KEL-KMVD-50-AICS-02-122,"Ezhukone, Kottarakkara road",8.9806723,76.7213028,ai_enforcement,,,,,Kollam,unverified,govt_list,,2026-12-20,
+KL-KLM-0031,KL-KEL-KMVD-50-AICS-02-123,"Karikkam, Kottarakkara road",8.992999,76.7920006,ai_enforcement,,,,,Kollam,unverified,govt_list,,2026-12-20,
+KL-KLM-0032,KL-KEL-KMVD-50-AICS-02-124,"Titanium Jn, Sasthamkotta road",9.000891,76.5353628,ai_enforcement,,,,,Kollam,unverified,govt_list,,2026-12-20,
+KL-KLM-0033,KL-KEL-KMVD-50-AICS-02-125,Randu road Jn,9.0020333,76.6628836,ai_enforcement,,,,,Kollam,unverified,govt_list,,2026-12-20,
+KL-KLM-0034,KL-KEL-KMVD-50-AICS-02-126,"Market Jn Kottarakkara, Puthoor road",9.0063966,76.7721014,ai_enforcement,,,,,Kollam,unverified,govt_list,,2026-12-20,
+KL-KLM-0035,KL-KEL-KMVD-50-AICS-02-127,"Punaloor, Kottarakkara road",9.0176838,76.9255281,ai_enforcement,,,,,Kollam,unverified,govt_list,,2026-12-20,
+KL-KLM-0036,KL-KEL-KMVD-50-AICS-02-128,Karalimukk Jn,9.0243105,76.606057,ai_enforcement,,,,,Kollam,unverified,govt_list,,2026-12-20,
+KL-KLM-0037,KL-KEL-KMVD-50-AICS-02-129,"Kunnikode, Kottarakkara road",9.0262467,76.8508431,ai_enforcement,,,,,Kollam,unverified,govt_list,,2026-12-20,
+KL-KLM-0038,KL-KEL-KMVD-50-AICS-02-130,"Puthoor, Kottarakkara road",9.0416382,76.7151043,ai_enforcement,,,,,Kollam,unverified,govt_list,,2026-12-20,
+KL-KLM-0039,KL-KEL-KMVD-50-AICS-02-131,Mynagappally - Sasthamkotta road,9.0423429,76.585005,ai_enforcement,,,,,Kollam,unverified,govt_list,,2026-12-20,
+KL-KLM-0040,KL-KEL-KMVD-50-AICS-02-132,Sasthamkotta,9.0432876,76.625558,ai_enforcement,,,,,Kollam,unverified,govt_list,,2026-12-20,
+KL-KLM-0041,KL-KEL-KMVD-50-AICS-02-133,Karunagappally Jn,9.0484933,76.5363593,ai_enforcement,,,,,Kollam,unverified,govt_list,,2026-12-20,
+KL-KLM-0042,KL-KEL-KMVD-50-AICS-02-134,Bharanikavu Jn,9.0595063,76.6391344,ai_enforcement,,,,,Kollam,unverified,govt_list,,2026-12-20,
+KL-KLM-0043,KL-KEL-KMVD-50-AICS-02-135,Nediyavila Jn,9.061752,76.6746959,ai_enforcement,,,,,Kollam,unverified,govt_list,,2026-12-20,
+KL-KLM-0044,KL-KEL-KMVD-50-AICS-02-136,Patharam. High School Jn. Karunagappally road,9.0751864,76.6050413,ai_enforcement,,,,,Kollam,unverified,govt_list,,2026-12-20,
+KL-KLM-0045,KL-KEL-KMVD-50-AICS-02-137,Puthiyakavu Jn,9.0781564,76.5316868,ai_enforcement,,,,,Kollam,unverified,govt_list,,2026-12-20,
+KL-KLM-0046,KL-KEL-KMVD-50-AICS-02-138,"Alappat Jn, Kulakkada",9.0803718,76.7529852,ai_enforcement,,,,,Kollam,unverified,govt_list,,2026-12-20,
+KL-KLM-0047,KL-KEL-KMVD-50-AICS-02-139,Thazhava Jn,9.0875852,76.5543571,ai_enforcement,,,,,Kollam,unverified,govt_list,,2026-12-20,
+KL-KLM-0048,KL-KEL-KMVD-50-AICS-02-140,Chakkuvally Jn,9.0886587,76.6382357,ai_enforcement,,,,,Kollam,unverified,govt_list,,2026-12-20,
+KL-KLM-0049,KL-KEL-KMVD-50-AICS-02-141,Pathanapuram,9.0888818,76.8560478,ai_enforcement,,,,,Kollam,unverified,govt_list,,2026-12-20,
+KL-KLM-0050,KL-KEL-KMVD-50-AICS-02-142,"Oachira Bypass Jn,",9.1293042,76.5153318,ai_enforcement,,,,,Kollam,unverified,govt_list,,2026-12-20,
+KL-PTA-0001,KL-KEL-KMVD-50-AICS-03-143,"Kadampanad Jn, Eanath road",9.0919576,76.6865217,ai_enforcement,,,,,Pathanamthitta,unverified,govt_list,,2026-12-20,
+KL-PTA-0002,KL-KEL-KMVD-50-AICS-03-144,"Enath, Adoor MC road",9.0930627,76.753298,ai_enforcement,,,,,Pathanamthitta,unverified,govt_list,,2026-12-20,
+KL-PTA-0003,KL-KEL-KMVD-50-AICS-03-145,"Kalanjoor Jn, Elamannoor - Paadam road",9.1203337,76.851057,ai_enforcement,,,,,Pathanamthitta,unverified,govt_list,,2026-12-20,
+KL-PTA-0004,KL-KEL-KMVD-50-AICS-03-146,"Nellimuttilpadi Jn, Sasthamkotta road",9.1396588,76.733111,ai_enforcement,,,,,Pathanamthitta,unverified,govt_list,,2026-12-20,
+KL-PTA-0005,KL-KEL-KMVD-50-AICS-03-147,"Ezhamkulam Jn, Adoor road",9.1449214,76.7681462,ai_enforcement,,,,,Pathanamthitta,unverified,govt_list,,2026-12-20,
+KL-PTA-0006,KL-KEL-KMVD-50-AICS-03-148,Adoor Jn,9.1524744,76.7356439,ai_enforcement,,,,,Pathanamthitta,unverified,govt_list,,2026-12-20,
+KL-PTA-0007,KL-KEL-KMVD-50-AICS-03-149,"High school Jn, Adoor",9.1615392,76.7208395,ai_enforcement,,,,,Pathanamthitta,unverified,govt_list,,2026-12-20,
+KL-PTA-0008,KL-KEL-KMVD-50-AICS-03-150,"Anandapally Jn, Pathanamthitta road",9.1763663,76.7415494,ai_enforcement,,,,,Pathanamthitta,unverified,govt_list,,2026-12-20,
+KL-PTA-0009,KL-KEL-KMVD-50-AICS-03-151,Pandalam Medical mission Jn,9.216957,76.6811076,ai_enforcement,,,,,Pathanamthitta,unverified,govt_list,,2026-12-20,
+KL-PTA-0010,KL-KEL-KMVD-50-AICS-03-152,"Konni, Pathanapuram road",9.2218772,76.8509457,ai_enforcement,,,,,Pathanamthitta,unverified,govt_list,,2026-12-20,
+KL-PTA-0011,KL-KEL-KMVD-50-AICS-03-153,"Pandalam, Kaippattoor road",9.2236659,76.6831853,ai_enforcement,,,,,Pathanamthitta,unverified,govt_list,,2026-12-20,
+KL-PTA-0012,KL-KEL-KMVD-50-AICS-03-154,"MC road, Kulanada",9.2424841,76.6723683,ai_enforcement,,,,,Pathanamthitta,unverified,govt_list,,2026-12-20,
+KL-PTA-0013,KL-KEL-KMVD-50-AICS-03-155,"Omallur, Puthenpeedika, Pathanamthitta road",9.2544153,76.7619544,ai_enforcement,,,,,Pathanamthitta,unverified,govt_list,,2026-12-20,
+KL-PTA-0014,KL-KEL-KMVD-50-AICS-03-156,Pathanamthitta Stadium Jn,9.2612751,76.7820679,ai_enforcement,,,,,Pathanamthitta,unverified,govt_list,,2026-12-20,
+KL-PTA-0015,KL-KEL-KMVD-50-AICS-03-157,Parumala Church Junction,9.326112,76.53661,ai_enforcement,,,,,Pathanamthitta,unverified,govt_list,,2026-12-20,
+KL-PTA-0016,KL-KEL-KMVD-50-AICS-03-158,"Aban Jn, Sabarimala road",9.2654802,76.7901588,ai_enforcement,,,,,Pathanamthitta,unverified,govt_list,,2026-12-20,
+KL-PTA-0017,KL-KEL-KMVD-50-AICS-03-159,"Elanthoor Jn, Kozhancheri road",9.3000101,76.7298612,ai_enforcement,,,,,Pathanamthitta,unverified,govt_list,,2026-12-20,
+KL-PTA-0018,KL-KEL-KMVD-50-AICS-03-160,"Chittar Jn, Thannithod road. Near bus stand",9.3296127,76.9258555,ai_enforcement,,,,,Pathanamthitta,unverified,govt_list,,2026-12-20,
+KL-PTA-0019,KL-KEL-KMVD-50-AICS-03-161,Kozhanchery. Thiruvalla road. Near bridge,9.3371442,76.7062382,ai_enforcement,,,,,Pathanamthitta,unverified,govt_list,,2026-12-20,
+KL-PTA-0020,KL-KEL-KMVD-50-AICS-03-162,"Vadasserikkara, Chittar road",9.3372718,76.8272158,ai_enforcement,,,,,Pathanamthitta,unverified,govt_list,,2026-12-20,
+KL-PTA-0021,KL-KEL-KMVD-50-AICS-03-163,"Kuttoor, Thiruvalla MCroad",9.357776,76.5890153,ai_enforcement,,,,,Pathanamthitta,unverified,govt_list,,2026-12-20,
+KL-PTA-0022,KL-KEL-KMVD-50-AICS-03-164,"Valanjavattom, Kavumbhagam - Mavelikkara road -",9.3587364,76.5415486,ai_enforcement,,,,,Pathanamthitta,unverified,govt_list,,2026-12-20,
+KL-PTA-0023,KL-KEL-KMVD-50-AICS-03-165,Blockpady,9.3619815,76.7769622,ai_enforcement,,,,,Pathanamthitta,unverified,govt_list,,2026-12-20,
+KL-PTA-0024,KL-KEL-KMVD-50-AICS-03-166,"Perunad Market Jn,",9.3674906,76.8494115,ai_enforcement,,,,,Pathanamthitta,unverified,govt_list,,2026-12-20,
+KL-PTA-0025,KL-KEL-KMVD-50-AICS-03-167,"Podiyadi - Nedumbaram, Ambalapuzha (Edathua) - Thiruvalla road",9.3679941,76.5353681,ai_enforcement,,,,,Pathanamthitta,unverified,govt_list,,2026-12-20,
+KL-PTA-0026,KL-KEL-KMVD-50-AICS-03-168,"Perumbuzha, Ranni, Pathanamthitta road",9.3794648,76.7796609,ai_enforcement,,,,,Pathanamthitta,unverified,govt_list,,2026-12-20,
+KL-PTA-0027,KL-KEL-KMVD-50-AICS-03-169,"Cross Jn, Thiruvalla",9.3808886,76.5746856,ai_enforcement,,,,,Pathanamthitta,unverified,govt_list,,2026-12-20,
+KL-PTA-0028,KL-KEL-KMVD-50-AICS-03-170,Idinjillam(Kavumbhagam Road),9.408548,76.549922,ai_enforcement,,,,,Pathanamthitta,unverified,govt_list,,2026-12-20,
+KL-PTA-0029,KL-KEL-KMVD-50-AICS-03-171,"Angadimukk, Ranni. Kozhancheri road",9.3827545,76.7793253,ai_enforcement,,,,,Pathanamthitta,unverified,govt_list,,2026-12-20,
+KL-PTA-0030,KL-KEL-KMVD-50-AICS-03-172,"Eraviperur, Thiruvalla road",9.3828929,76.6386073,ai_enforcement,,,,,Pathanamthitta,unverified,govt_list,,2026-12-20,
+KL-PTA-0031,KL-KEL-KMVD-50-AICS-03-173,"Thadiyoor, Thiruvalla road",9.3830391,76.7069443,ai_enforcement,,,,,Pathanamthitta,unverified,govt_list,,2026-12-20,
+KL-PTA-0032,KL-KEL-KMVD-50-AICS-03-174,"Ittiyappara, Ranni",9.3849077,76.7837393,ai_enforcement,,,,,Pathanamthitta,unverified,govt_list,,2026-12-20,
+KL-PTA-0033,KL-KEL-KMVD-50-AICS-03-175,"Thottabhagam, Thiruvalla road",9.3858409,76.6107784,ai_enforcement,,,,,Pathanamthitta,unverified,govt_list,,2026-12-20,
+KL-PTA-0034,KL-KEL-KMVD-50-AICS-03-176,"Bypass road, Changanassery Road",9.388379,76.5782097,ai_enforcement,,,,,Pathanamthitta,unverified,govt_list,,2026-12-20,
+KL-PTA-0035,KL-KEL-KMVD-50-AICS-03-177,"Vennikkulam, Thiruvalla road",9.3903968,76.6529766,ai_enforcement,,,,,Pathanamthitta,unverified,govt_list,,2026-12-20,
+KL-PTA-0036,KL-KEL-KMVD-50-AICS-03-178,Chilanga Jn,9.3919438,76.577804,ai_enforcement,,,,,Pathanamthitta,unverified,govt_list,,2026-12-20,
+KL-PTA-0037,KL-KEL-KMVD-50-AICS-03-179,"Perunthuruthi, Thiruvalla - Changanassery road",9.4064875,76.5597525,ai_enforcement,,,,,Pathanamthitta,unverified,govt_list,,2026-12-20,
+KL-PTA-0038,KL-KEL-KMVD-50-AICS-03-180,"Chalappaly, Mallappally road",9.4164549,76.7285495,ai_enforcement,,,,,Pathanamthitta,unverified,govt_list,,2026-12-20,
+KL-PTA-0039,KL-KEL-KMVD-50-AICS-03-181,"Mandamaruthi Jn, Ponkunnam road",9.4214295,76.7975895,ai_enforcement,,,,,Pathanamthitta,unverified,govt_list,,2026-12-20,
+KL-PTA-0040,KL-KEL-KMVD-50-AICS-03-182,"Vechoochira, Mannadisala Navodaya school road",9.4317538,76.851907,ai_enforcement,,,,,Pathanamthitta,unverified,govt_list,,2026-12-20,
+KL-PTA-0041,KL-KEL-KMVD-50-AICS-03-183,"Kunnanthanam Jn, Mallappally road",9.434784,76.6120628,ai_enforcement,,,,,Pathanamthitta,unverified,govt_list,,2026-12-20,
+KL-PTA-0042,KL-KEL-KMVD-50-AICS-03-184,"Mallapally, Thiruvalla road",9.4439491,76.6511758,ai_enforcement,,,,,Pathanamthitta,unverified,govt_list,,2026-12-20,
+KL-PTA-0043,KL-KEL-KMVD-50-AICS-03-185,"Chungapara Jn, Mallappally road",9.451624,76.7455232,ai_enforcement,,,,,Pathanamthitta,unverified,govt_list,,2026-12-20,
+KL-PTA-0044,KL-KEL-KMVD-50-AICS-03-186,"Nedungadappally, Changanassery road",9.4627189,76.6380813,ai_enforcement,,,,,Pathanamthitta,unverified,govt_list,,2026-12-20,
+KL-ALP-0001,KL-KEL-KMVD-50-AICS-04-187,Mukkada jn,9.1514893,76.513843,ai_enforcement,,,,,Alappuzha,unverified,govt_list,,2026-12-20,
+KL-ALP-0002,KL-KEL-KMVD-50-AICS-04-188,Kayamkulam Govt Hospital Rd,9.171988,76.498481,ai_enforcement,,,,,Alappuzha,unverified,govt_list,,2026-12-20,
+KL-ALP-0003,KL-KEL-KMVD-50-AICS-04-189,Charumoodu,9.1748553,76.6124068,ai_enforcement,,,,,Alappuzha,unverified,govt_list,,2026-12-20,
+KL-ALP-0004,KL-KEL-KMVD-50-AICS-04-190,Pullukulangara,9.1760545,76.4732807,ai_enforcement,,,,,Alappuzha,unverified,govt_list,,2026-12-20,
+KL-ALP-0005,KL-KEL-KMVD-50-AICS-04-191,Kattanam,9.1764854,76.5629889,ai_enforcement,,,,,Alappuzha,unverified,govt_list,,2026-12-20,
+KL-ALP-0006,KL-KEL-KMVD-50-AICS-04-192,Kuttitheruvu jn,9.176729,76.5257847,ai_enforcement,,,,,Alappuzha,unverified,govt_list,,2026-12-20,
+KL-ALP-0007,KL-KEL-KMVD-50-AICS-04-193,Muthukulam high school junction,9.2136987,76.4614916,ai_enforcement,,,,,Alappuzha,unverified,govt_list,,2026-12-20,
+KL-ALP-0008,KL-KEL-KMVD-50-AICS-04-194,mangam kuzhiyil,9.2348281,76.5898527,ai_enforcement,,,,,Alappuzha,unverified,govt_list,,2026-12-20,
+KL-ALP-0009,KL-KEL-KMVD-50-AICS-04-195,Thattarambalam,9.2473627,76.5205897,ai_enforcement,,,,,Alappuzha,unverified,govt_list,,2026-12-20,
+KL-ALP-0010,KL-KEL-KMVD-50-AICS-04-196,Choondupalaka junction muttom,9.2513432,76.4879771,ai_enforcement,,,,,Alappuzha,unverified,govt_list,,2026-12-20,
+KL-ALP-0011,KL-KEL-KMVD-50-AICS-04-197,Kollakadavu,9.2524973,76.5856424,ai_enforcement,,,,,Alappuzha,unverified,govt_list,,2026-12-20,
+KL-ALP-0012,KL-KEL-KMVD-50-AICS-04-198,Michel junction,9.2531055,76.5403902,ai_enforcement,,,,,Alappuzha,unverified,govt_list,,2026-12-20,
+KL-ALP-0013,KL-KEL-KMVD-50-AICS-04-199,Thrickunnappuzha,9.258257,76.415632,ai_enforcement,,,,,Alappuzha,unverified,govt_list,,2026-12-20,
+KL-ALP-0014,KL-KEL-KMVD-50-AICS-04-200,Ikya Junction,9.177174,76.4849,ai_enforcement,,,,,Alappuzha,unverified,govt_list,,2026-12-20,
+KL-ALP-0015,KL-KEL-KMVD-50-AICS-04-201,Madhava junction,9.2838388,76.4545059,ai_enforcement,,,,,Alappuzha,unverified,govt_list,,2026-12-20,
+KL-ALP-0016,KL-KEL-KMVD-50-AICS-04-202,Mulakuzha,9.3011009,76.6315041,ai_enforcement,,,,,Alappuzha,unverified,govt_list,,2026-12-20,
+KL-ALP-0017,KL-KEL-KMVD-50-AICS-04-203,Nangyarkulangara(Thrikkunnapuzha Road),9.259619,76.460688,ai_enforcement,,,,,Alappuzha,unverified,govt_list,,2026-12-20,
+KL-ALP-0018,KL-KEL-KMVD-50-AICS-04-204,"Marketjuncion,kacheri junction",9.3136489,76.6191415,ai_enforcement,,,,,Alappuzha,unverified,govt_list,,2026-12-20,
+KL-ALP-0019,KL-KEL-KMVD-50-AICS-04-205,Veeyapuram,9.3184482,76.4594956,ai_enforcement,,,,,Alappuzha,unverified,govt_list,,2026-12-20,
+KL-ALP-0020,KL-KEL-KMVD-50-AICS-04-206,Mannaar,9.3256887,76.5322876,ai_enforcement,,,,,Alappuzha,unverified,govt_list,,2026-12-20,
+KL-ALP-0021,KL-KEL-KMVD-50-AICS-04-207,Kallisseri,9.3363559,76.6033317,ai_enforcement,,,,,Alappuzha,unverified,govt_list,,2026-12-20,
+KL-ALP-0022,KL-KEL-KMVD-50-AICS-04-208,Edathua,9.3634802,76.4762779,ai_enforcement,,,,,Alappuzha,unverified,govt_list,,2026-12-20,
+KL-ALP-0023,KL-KEL-KMVD-50-AICS-04-209,Thottappalli,9.315957,76.387853,ai_enforcement,,,,,Alappuzha,unverified,govt_list,,2026-12-20,
+KL-ALP-0024,KL-KEL-KMVD-50-AICS-04-210,Ambalappuzha(Edathua Road),9.383509,76.357872,ai_enforcement,,,,,Alappuzha,unverified,govt_list,,2026-12-20,
+KL-ALP-0025,KL-KEL-KMVD-50-AICS-04-211,Valanjavazhi(SN Kavala),9.401926,76.357819,ai_enforcement,,,,,Alappuzha,unverified,govt_list,,2026-12-20,
+KL-ALP-0026,KL-KEL-KMVD-50-AICS-04-212,Kaichoondy,9.512952,76.3382155,ai_enforcement,,,,,Alappuzha,unverified,govt_list,,2026-12-20,
+KL-ALP-0027,KL-KEL-KMVD-50-AICS-04-213,"Kaithavan, kalarcode",9.4704225,76.3443066,ai_enforcement,,,,,Alappuzha,unverified,govt_list,,2026-12-20,
+KL-ALP-0028,KL-KEL-KMVD-50-AICS-04-214,Valiyakulam junction,9.4818996,76.3313591,ai_enforcement,,,,,Alappuzha,unverified,govt_list,,2026-12-20,
+KL-ALP-0029,KL-KEL-KMVD-50-AICS-04-215,Zackariya bazar,9.4919314,76.3263084,ai_enforcement,,,,,Alappuzha,unverified,govt_list,,2026-12-20,
+KL-ALP-0030,KL-KEL-KMVD-50-AICS-04-216,Power house bridge,9.5005718,76.328774,ai_enforcement,,,,,Alappuzha,unverified,govt_list,,2026-12-20,
+KL-ALP-0031,KL-KEL-KMVD-50-AICS-04-217,District court alappuzha,9.502623,76.3415061,ai_enforcement,,,,,Alappuzha,unverified,govt_list,,2026-12-20,
+KL-ALP-0032,KL-KEL-KMVD-50-AICS-04-218,Valyachudukaad,9.475753,76.337596,ai_enforcement,,,,,Alappuzha,unverified,govt_list,,2026-12-20,
+KL-ALP-0033,KL-KEL-KMVD-50-AICS-04-219,Irumbu Paalam,9.496021,76.338934,ai_enforcement,,,,,Alappuzha,unverified,govt_list,,2026-12-20,
+KL-ALP-0034,KL-KEL-KMVD-50-AICS-04-220,Muhamma,9.6042494,76.3591657,ai_enforcement,,,,,Alappuzha,unverified,govt_list,,2026-12-20,
+KL-ALP-0035,KL-KEL-KMVD-50-AICS-04-221,Thannermukkom bund,9.6771708,76.3926739,ai_enforcement,,,,,Alappuzha,unverified,govt_list,,2026-12-20,
+KL-ALP-0036,KL-KEL-KMVD-50-AICS-04-222,Cherthala court junction,9.6901971,76.3432823,ai_enforcement,,,,,Alappuzha,unverified,govt_list,,2026-12-20,
+KL-ALP-0037,KL-KEL-KMVD-50-AICS-04-223,Kattoor,9.566642,76.308784,ai_enforcement,,,,,Alappuzha,unverified,govt_list,,2026-12-20,
+KL-ALP-0038,KL-KEL-KMVD-50-AICS-04-224,Shaktheeswaran Junction,9.695453,76.325799,ai_enforcement,,,,,Alappuzha,unverified,govt_list,,2026-12-20,
+KL-ALP-0039,KL-KEL-KMVD-50-AICS-04-225,thuravoor td junction,9.7681592,76.3186806,ai_enforcement,,,,,Alappuzha,unverified,govt_list,,2026-12-20,
+KL-ALP-0040,KL-KEL-KMVD-50-AICS-04-226,Thyckattushery ferry,9.7753032,76.3356964,ai_enforcement,,,,,Alappuzha,unverified,govt_list,,2026-12-20,
+KL-ALP-0041,KL-KEL-KMVD-50-AICS-04-227,Arookutti bridge,9.8694427,76.3213479,ai_enforcement,,,,,Alappuzha,unverified,govt_list,,2026-12-20,
+KL-KTM-0001,KL-KEL-KMVD-50-AICS-05-228,Laikadu bridge – 1,9.4296846,76.5446039,ai_enforcement,,,,,Kottayam,unverified,govt_list,,2026-12-20,
+KL-KTM-0002,KL-KEL-KMVD-50-AICS-05-229,Laikadu Bridge – 2,9.4298202,76.5445355,ai_enforcement,,,,,Kottayam,unverified,govt_list,,2026-12-20,
+KL-KTM-0003,KL-KEL-KMVD-50-AICS-05-230,Kattachira,9.676098,76.589123,ai_enforcement,,,,,Kottayam,unverified,govt_list,,2026-12-20,
+KL-KTM-0004,KL-KEL-KMVD-50-AICS-05-231,Parelappally church,9.456794,76.552288,ai_enforcement,,,,,Kottayam,unverified,govt_list,,2026-12-20,
+KL-KTM-0005,KL-KEL-KMVD-50-AICS-05-232,Kannanperoor bridge – 1,9.4698699,76.5295594,ai_enforcement,,,,,Kottayam,unverified,govt_list,,2026-12-20,
+KL-KTM-0006,KL-KEL-KMVD-50-AICS-05-233,Kannanperoor bridge – 2,9.4704057,76.5294309,ai_enforcement,,,,,Kottayam,unverified,govt_list,,2026-12-20,
+KL-KTM-0007,KL-KEL-KMVD-50-AICS-05-234,Karukachal – 1,9.5007746,76.635727,ai_enforcement,,,,,Kottayam,unverified,govt_list,,2026-12-20,
+KL-KTM-0008,KL-KEL-KMVD-50-AICS-05-235,Karukachal – 2,9.5046767,76.6406555,ai_enforcement,,,,,Kottayam,unverified,govt_list,,2026-12-20,
+KL-KTM-0009,KL-KEL-KMVD-50-AICS-05-236,Kanjirappally,9.5603616,76.8106445,ai_enforcement,,,,,Kottayam,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-KTM-0010,KL-KEL-KMVD-50-AICS-05-237,"NearPolicestation, Ponkunnam, KKroad",9.5621733,76.7721317,ai_enforcement,,,,,Kottayam,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-KTM-0011,KL-KEL-KMVD-50-AICS-05-238,PonkunnamPolicestationPalaroad,9.5641394,76.7622764,ai_enforcement,,,,,Kottayam,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-KTM-0012,KL-KEL-KMVD-50-AICS-05-239,"Kodimatha-2, Manipuzha",9.5660538,76.5186147,ai_enforcement,,,,,Kottayam,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-KTM-0013,KL-KEL-KMVD-50-AICS-05-240,PalaRoad-Ponkunnam,9.5687085,76.7533038,ai_enforcement,,,,,Kottayam,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-KTM-0014,KL-KEL-KMVD-50-AICS-05-241,Kodimatha–1,9.5727248,76.5196126,ai_enforcement,,,,,Kottayam,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-KTM-0015,KL-KEL-KMVD-50-AICS-05-242,KottayamKumalyroad,9.5883523,76.539343,ai_enforcement,,,,,Kottayam,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-KTM-0016,KL-KEL-KMVD-50-AICS-05-243,KKroadKanjikuzhi,9.5885892,76.5364632,ai_enforcement,,,,,Kottayam,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-KTM-0017,KL-KEL-KMVD-50-AICS-05-244,KottayamKumarakomroad–1,9.5946188,76.5208013,ai_enforcement,,,,,Kottayam,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-KTM-0018,KL-KEL-KMVD-50-AICS-05-245,KottayamKumarakomroad–2,9.5951792,76.5176962,ai_enforcement,,,,,Kottayam,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-KTM-0019,KL-KEL-KMVD-50-AICS-05-246,Nagampadombridge–1,9.5987549,76.528686,ai_enforcement,,,,,Kottayam,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-KTM-0020,KL-KEL-KMVD-50-AICS-05-247,Nagampadombridge–2,9.6104973,76.5333283,ai_enforcement,,,,,Kottayam,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-KTM-0021,KL-KEL-KMVD-50-AICS-05-248,"St. Josephchurch, Paikatown–2",9.6531759,76.7240796,ai_enforcement,,,,,Kottayam,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-KTM-0022,KL-KEL-KMVD-50-AICS-05-249,Central junction–2,9.6644781,76.5537774,ai_enforcement,,,,,Kottayam,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-KTM-0023,KL-KEL-KMVD-50-AICS-05-250,"St. Josephchurch, Paikatown–1",9.6740319,76.6999364,ai_enforcement,,,,,Kottayam,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-KTM-0024,KL-KEL-KMVD-50-AICS-05-251,Central junction–1,9.6784259,76.5579359,ai_enforcement,,,,,Kottayam,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-KTM-0025,KL-KEL-KMVD-50-AICS-05-252,"Aaniyilapp, Eerattupetta",9.679143,76.7883634,ai_enforcement,,,,,Kottayam,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-KTM-0026,KL-KEL-KMVD-50-AICS-05-253,"Aruvithurachurch-1, Erattupetta",9.6856967,76.7770483,ai_enforcement,,,,,Kottayam,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-KTM-0027,KL-KEL-KMVD-50-AICS-05-254,"AruvithuraChurch-2, Earttupetta",9.6861883,76.77715,ai_enforcement,,,,,Kottayam,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-KTM-0028,KL-KEL-KMVD-50-AICS-05-255,"NearMubarakMasjid, Nadaykkal",9.6902408,76.7862001,ai_enforcement,,,,,Kottayam,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-KTM-0029,KL-KEL-KMVD-50-AICS-05-256,"AlmanarHSS, Erattupetta",9.6910434,76.782137,ai_enforcement,,,,,Kottayam,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-KTM-0030,KL-KEL-KMVD-50-AICS-05-257,"Masjidnoorjumamasjid, Erattupetta1",9.6932172,76.7702609,ai_enforcement,,,,,Kottayam,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-KTM-0031,KL-KEL-KMVD-50-AICS-05-258,"MasjidNoorJumaMasjid, Erattupetta2",9.6945708,76.7671927,ai_enforcement,,,,,Kottayam,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-KTM-0032,KL-KEL-KMVD-50-AICS-05-259,PonkunnamBridge–2,9.7044824,76.6840418,ai_enforcement,,,,,Kottayam,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-KTM-0033,KL-KEL-KMVD-50-AICS-05-260,HeadpostofficePala–2,9.7058014,76.6695493,ai_enforcement,,,,,Kottayam,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-KTM-0034,KL-KEL-KMVD-50-AICS-05-261,PonkunnamBridge–1,9.7096535,76.6825593,ai_enforcement,,,,,Kottayam,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-KTM-0035,KL-KEL-KMVD-50-AICS-05-262,HeadpostofficePala–1,9.7097633,76.6788096,ai_enforcement,,,,,Kottayam,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-KTM-0036,KL-KEL-KMVD-50-AICS-05-263,SRTO1Pala,9.7115617,76.6993877,ai_enforcement,,,,,Kottayam,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-KTM-0037,KL-KEL-KMVD-50-AICS-05-264,SRTO2Pala,9.7118116,76.6933798,ai_enforcement,,,,,Kottayam,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-KTM-0038,KL-KEL-KMVD-50-AICS-05-265,NearKSEBPala-1,9.7172254,76.6827236,ai_enforcement,,,,,Kottayam,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-KTM-0039,KL-KEL-KMVD-50-AICS-05-266,RVjunctionPala–2,9.71725,76.689245,ai_enforcement,,,,,Kottayam,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-KTM-0040,KL-KEL-KMVD-50-AICS-05-267,NearKSEBPala–2,9.7202748,76.6795251,ai_enforcement,,,,,Kottayam,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-KTM-0041,KL-KEL-KMVD-50-AICS-05-268,RVJunctionPala–1,9.7319086,76.6926096,ai_enforcement,,,,,Kottayam,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-KTM-0042,KL-KEL-KMVD-50-AICS-05-269,NearGovthospital Thalayolaparambu,9.7828854,76.4550842,ai_enforcement,,,,,Kottayam,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-KTM-0043,KL-KEL-KMVD-50-AICS-05-270,Govthospital junction,9.7859703,76.4541625,ai_enforcement,,,,,Kottayam,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-KTM-0044,KL-KEL-KMVD-50-AICS-05-271,NearThalapparajunction,9.7877782,76.4589748,ai_enforcement,,,,,Kottayam,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-IDK-0001,KL-KEL-KMVD-50-AICS-06-272,GHroad,10.0882902,77.0602522,ai_enforcement,,,,,Idukki,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-IDK-0002,KL-KEL-KMVD-50-AICS-06-273,"Munnar,theatrebazar",10.0771903,77.0630119,ai_enforcement,,,,,Idukki,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-IDK-0003,KL-KEL-KMVD-50-AICS-06-274,Adimali 2,10.0157731,76.9531487,ai_enforcement,,,,,Idukki,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-IDK-0004,KL-KEL-KMVD-50-AICS-06-275,Adimali 1,10.0144024,76.9449092,ai_enforcement,,,,,Idukki,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-IDK-0005,KL-KEL-KMVD-50-AICS-06-276,Poopparajunction,9.9766977,77.2087779,ai_enforcement,,,,,Idukki,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-IDK-0006,KL-KEL-KMVD-50-AICS-06-277,Rajakumari,9.9686208,77.1513102,ai_enforcement,,,,,Idukki,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-IDK-0007,KL-KEL-KMVD-50-AICS-06-278,Rajakkad,9.9629834,77.0994237,ai_enforcement,,,,,Idukki,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-IDK-0008,KL-KEL-KMVD-50-AICS-06-279,Murickassery,9.9135625,77.0097104,ai_enforcement,,,,,Idukki,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-IDK-0009,KL-KEL-KMVD-50-AICS-06-280,Vengalloor,9.9123434,76.6975596,ai_enforcement,,,,,Idukki,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-IDK-0010,KL-KEL-KMVD-50-AICS-06-281,muthalakodam,9.9108572,76.7342344,ai_enforcement,,,,,Idukki,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-IDK-0011,KL-KEL-KMVD-50-AICS-06-282,Al azharcollege,9.908105,76.7211201,ai_enforcement,,,,,Idukki,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-IDK-0012,KL-KEL-KMVD-50-AICS-06-283,Vengalloor2,9.9077899,76.7081101,ai_enforcement,,,,,Idukki,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-IDK-0013,KL-KEL-KMVD-50-AICS-06-284,Mangattukavala,9.9023879,76.7260507,ai_enforcement,,,,,Idukki,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-IDK-0014,KL-KEL-KMVD-50-AICS-06-285,Boyshighschool junction,9.9004221,76.7212189,ai_enforcement,,,,,Idukki,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-IDK-0015,KL-KEL-KMVD-50-AICS-06-286,Kaarickode,9.9002655,76.7295821,ai_enforcement,,,,,Idukki,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-IDK-0016,KL-KEL-KMVD-50-AICS-06-287,Kolani parackadavu,9.8991448,76.6983965,ai_enforcement,,,,,Idukki,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-IDK-0017,KL-KEL-KMVD-50-AICS-06-288,Municipal park,9.89729,76.7117988,ai_enforcement,,,,,Idukki,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-IDK-0018,KL-KEL-KMVD-50-AICS-06-289,Manakkadjunction,9.8965838,76.7056595,ai_enforcement,,,,,Idukki,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-IDK-0019,KL-KEL-KMVD-50-AICS-06-290,Kanjiramattomjunction,9.895991,76.7188127,ai_enforcement,,,,,Idukki,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-IDK-0020,KL-KEL-KMVD-50-AICS-06-291,Karimban,9.8926749,76.9721809,ai_enforcement,,,,,Idukki,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-IDK-0021,KL-KEL-KMVD-50-AICS-06-292,Kolani,9.8881432,76.6966309,ai_enforcement,,,,,Idukki,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-IDK-0022,KL-KEL-KMVD-50-AICS-06-293,Thopramkudy,9.8776912,77.0563842,ai_enforcement,,,,,Idukki,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-IDK-0023,KL-KEL-KMVD-50-AICS-06-294,Mrala,9.8575367,76.729575,ai_enforcement,,,,,Idukki,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-IDK-0024,KL-KEL-KMVD-50-AICS-06-295,Cheruthoni,9.8433871,76.9847038,ai_enforcement,,,,,Idukki,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-IDK-0025,KL-KEL-KMVD-50-AICS-06-296,Nedumkandam,9.8396219,77.1574032,ai_enforcement,,,,,Idukki,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-IDK-0026,KL-KEL-KMVD-50-AICS-06-297,Thankamani,9.8382501,77.0394942,ai_enforcement,,,,,Idukki,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-IDK-0027,KL-KEL-KMVD-50-AICS-06-298,Kattappana2erattayarroad,9.7604431,77.1150917,ai_enforcement,,,,,Idukki,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-IDK-0028,KL-KEL-KMVD-50-AICS-06-299,Kattappana,9.7558938,77.1189376,ai_enforcement,,,,,Idukki,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-IDK-0029,KL-KEL-KMVD-50-AICS-06-300,Kanchiyar,9.7456309,77.0769403,ai_enforcement,,,,,Idukki,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-IDK-0030,KL-KEL-KMVD-50-AICS-06-301,Upputhura,9.6972272,77.0206534,ai_enforcement,,,,,Idukki,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-IDK-0031,KL-KEL-KMVD-50-AICS-06-302,Anackara,9.6628398,77.1595825,ai_enforcement,,,,,Idukki,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-IDK-0032,KL-KEL-KMVD-50-AICS-06-303,Wagamon,9.6498758,76.9263138,ai_enforcement,,,,,Idukki,unverified,govt_list,,2026-12-20,
+KL-IDK-0033,KL-KEL-KMVD-50-AICS-06-304,1st mile,9.6187621,77.1581861,ai_enforcement,,,,,Idukki,unverified,govt_list,,2026-12-20,
+KL-IDK-0034,KL-KEL-KMVD-50-AICS-06-305,Kuttikanam Elappara road Pallickunn,9.6108159,76.9689827,ai_enforcement,,,,,Idukki,unverified,govt_list,,2026-12-20,
+KL-IDK-0035,KL-KEL-KMVD-50-AICS-06-306,Kumily,9.6066012,77.1634271,ai_enforcement,,,,,Idukki,unverified,govt_list,,2026-12-20,
+KL-IDK-0036,KL-KEL-KMVD-50-AICS-06-307,Kuttikanam(Kuttikanam Mundakayam road),9.5792949,76.970636,ai_enforcement,,,,,Idukki,unverified,govt_list,,2026-12-20,
+KL-IDK-0037,KL-KEL-KMVD-50-AICS-06-308,Vandiperiyar,9.5714768,77.0888218,ai_enforcement,,,,,Idukki,unverified,govt_list,,2026-12-20,
+KL-IDK-0038,KL-KEL-KMVD-50-AICS-06-309,Mundakkayam(Mundakayam Kuttikanam road),9.5389935,76.9010992,ai_enforcement,,,,,Idukki,unverified,govt_list,,2026-12-20,
+KL-EKM-0001,KL-KEL-KMVD-50-AICS-07-310,Aryankavu,9.8481617,76.4095606,ai_enforcement,,,,,Ernakulam,unverified,govt_list,,2026-12-20,
+KL-EKM-0002,KL-KEL-KMVD-50-AICS-07-311,Puthenkavu,9.8570157,76.3836426,ai_enforcement,,,,,Ernakulam,unverified,govt_list,,2026-12-20,
+KL-EKM-0003,KL-KEL-KMVD-50-AICS-07-312,Aroor Thoppumpadi road,9.8872455,76.2982202,ai_enforcement,,,,,Ernakulam,unverified,govt_list,,2026-12-20,
+KL-EKM-0004,KL-KEL-KMVD-50-AICS-07-313,Kumbalam Panangad bridge,9.9107912,76.3165092,ai_enforcement,,,,,Ernakulam,unverified,govt_list,,2026-12-20,
+KL-EKM-0005,KL-KEL-KMVD-50-AICS-07-314,Aroor,9.9144159,76.5834088,ai_enforcement,,,,,Ernakulam,unverified,govt_list,,2026-12-20,
+KL-EKM-0006,KL-KEL-KMVD-50-AICS-07-315,Nettoor,9.9151663,76.3167999,ai_enforcement,,,,,Ernakulam,unverified,govt_list,,2026-12-20,
+KL-EKM-0007,KL-KEL-KMVD-50-AICS-07-316,Udyamperoor,9.9171323,76.3626331,ai_enforcement,,,,,Ernakulam,unverified,govt_list,,2026-12-20,
+KL-EKM-0008,KL-KEL-KMVD-50-AICS-07-317,Near Alexander Parampithara bridge,9.9294878,76.29045,ai_enforcement,,,,,Ernakulam,unverified,govt_list,,2026-12-20,
+KL-EKM-0009,KL-KEL-KMVD-50-AICS-07-318,Parippu jn,9.9354897,76.2528456,ai_enforcement,,,,,Ernakulam,unverified,govt_list,,2026-12-20,
+KL-EKM-0010,KL-KEL-KMVD-50-AICS-07-319,Thiruvankulam,9.9456043,76.3697717,ai_enforcement,,,,,Ernakulam,unverified,govt_list,,2026-12-20,
+KL-EKM-0011,KL-KEL-KMVD-50-AICS-07-320,Karigachira,9.952464,76.3586813,ai_enforcement,,,,,Ernakulam,unverified,govt_list,,2026-12-20,
+KL-EKM-0012,KL-KEL-KMVD-50-AICS-07-321,Aavoli,9.9541769,76.6278731,ai_enforcement,,,,,Ernakulam,unverified,govt_list,,2026-12-20,
+KL-EKM-0013,KL-KEL-KMVD-50-AICS-07-322,Anicadu,9.9620057,76.6176238,ai_enforcement,,,,,Ernakulam,unverified,govt_list,,2026-12-20,
+KL-EKM-0014,KL-KEL-KMVD-50-AICS-07-323,Irumbanam,9.965175,76.357405,ai_enforcement,,,,,Ernakulam,unverified,govt_list,,2026-12-20,
+KL-EKM-0015,KL-KEL-KMVD-50-AICS-07-324,Valakom,9.9782523,76.5302171,ai_enforcement,,,,,Ernakulam,unverified,govt_list,,2026-12-20,
+KL-EKM-0016,KL-KEL-KMVD-50-AICS-07-325,Mudickal,9.9787159,76.5793238,ai_enforcement,,,,,Ernakulam,unverified,govt_list,,2026-12-20,
+KL-EKM-0017,KL-KEL-KMVD-50-AICS-07-326,Muvattupuzha pvt bus stand,9.9791568,76.5868065,ai_enforcement,,,,,Ernakulam,unverified,govt_list,,2026-12-20,
+KL-EKM-0018,KL-KEL-KMVD-50-AICS-07-328,Kaalamukku,9.9853721,76.2407218,ai_enforcement,,,,,Ernakulam,unverified,govt_list,,2026-12-20,
+KL-EKM-0019,KL-KEL-KMVD-50-AICS-07-329,Kadathi,9.9862008,76.5659816,ai_enforcement,,,,,Ernakulam,unverified,govt_list,,2026-12-20,
+KL-EKM-0020,KL-KEL-KMVD-50-AICS-07-330,Kakkadasseri,9.9973851,76.5987959,ai_enforcement,,,,,Ernakulam,unverified,govt_list,,2026-12-20,
+KL-EKM-0021,KL-KEL-KMVD-50-AICS-07-331,Vazhappally,9.9979554,76.5720812,ai_enforcement,,,,,Ernakulam,unverified,govt_list,,2026-12-20,
+KL-EKM-0022,KL-KEL-KMVD-50-AICS-07-332,Pattimattom,10.0240838,76.4541183,ai_enforcement,,,,,Ernakulam,unverified,govt_list,,2026-12-20,
+KL-EKM-0023,KL-KEL-KMVD-50-AICS-07-333,Njarackal,10.0385272,76.2197479,ai_enforcement,,,,,Ernakulam,unverified,govt_list,,2026-12-20,
+KL-EKM-0024,KL-KEL-KMVD-50-AICS-07-334,Mannoor,10.0449882,76.53393,ai_enforcement,,,,,Ernakulam,unverified,govt_list,,2026-12-20,
+KL-EKM-0025,KL-KEL-KMVD-50-AICS-07-335,Keezhillam,10.0497006,76.5327291,ai_enforcement,,,,,Ernakulam,unverified,govt_list,,2026-12-20,
+KL-EKM-0026,KL-KEL-KMVD-50-AICS-07-336,Oonukal,10.0522005,76.7056461,ai_enforcement,,,,,Ernakulam,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-EKM-0027,KL-KEL-KMVD-50-AICS-07-337,Vimalagiri Collegejunction,10.0589852,76.6154853,ai_enforcement,,,,,Ernakulam,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-EKM-0028,KL-KEL-KMVD-50-AICS-07-338,Kozhippalli,10.0602047,76.6358436,ai_enforcement,,,,,Ernakulam,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-EKM-0029,KL-KEL-KMVD-50-AICS-07-339,Arackapadi,10.0643543,76.4617974,ai_enforcement,,,,,Ernakulam,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-EKM-0030,KL-KEL-KMVD-50-AICS-07-340,KothamangalamGovthospital,10.0663089,76.6172737,ai_enforcement,,,,,Ernakulam,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-EKM-0031,KL-KEL-KMVD-50-AICS-07-341,Nangeli padi,10.0698332,76.6016197,ai_enforcement,,,,,Ernakulam,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-EKM-0032,KL-KEL-KMVD-50-AICS-07-342,Varappuzhabridge–1,10.0771118,76.2766201,ai_enforcement,,,,,Ernakulam,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-EKM-0033,KL-KEL-KMVD-50-AICS-07-343,Varappuzhabridge–2,10.0792993,76.2741605,ai_enforcement,,,,,Ernakulam,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-EKM-0034,KL-KEL-KMVD-50-AICS-07-344,Odackali,10.0893592,76.5643124,ai_enforcement,,,,,Ernakulam,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-EKM-0035,KL-KEL-KMVD-50-AICS-07-345,ThaquanagarThandekad,10.0969468,76.4503685,ai_enforcement,,,,,Ernakulam,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-EKM-0036,KL-KEL-KMVD-50-AICS-07-346,Koonammavu,10.1012887,76.2653501,ai_enforcement,,,,,Ernakulam,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-EKM-0037,KL-KEL-KMVD-50-AICS-07-347,Cherukunnam,10.1014788,76.5417965,ai_enforcement,,,,,Ernakulam,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-EKM-0038,KL-KEL-KMVD-50-AICS-07-348,Paathipalam,10.1077311,76.4757111,ai_enforcement,,,,,Ernakulam,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-EKM-0039,KL-KEL-KMVD-50-AICS-07-349,Perumbavoorsignal MCroad,10.1114288,76.4790709,ai_enforcement,,,,,Ernakulam,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-EKM-0040,KL-KEL-KMVD-50-AICS-07-350,AMroadPerumbavoor–2,10.1145278,76.470115,ai_enforcement,,,,,Ernakulam,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-EKM-0041,KL-KEL-KMVD-50-AICS-07-351,Iringol,10.1155811,76.5008799,ai_enforcement,,,,,Ernakulam,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-EKM-0042,KL-KEL-KMVD-50-AICS-07-352,AMroadPerumbavoor–1,10.1161584,76.484619,ai_enforcement,,,,,Ernakulam,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-EKM-0043,KL-KEL-KMVD-50-AICS-07-353,MuvattupuzhaKSRTCjunction,10.116601,76.4455949,ai_enforcement,,,,,Ernakulam,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-EKM-0044,KL-KEL-KMVD-50-AICS-07-354,Kaduval jn,10.1229956,76.4733863,ai_enforcement,,,,,Ernakulam,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-EKM-0045,KL-KEL-KMVD-50-AICS-07-355,Cherayi padam,10.1411132,76.2031983,ai_enforcement,,,,,Ernakulam,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-EKM-0046,KL-KEL-KMVD-50-AICS-07-356,PerumpadannaNorthParavoor,10.1411133,76.2031983,ai_enforcement,,,,,Ernakulam,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-EKM-0047,KL-KEL-KMVD-50-AICS-07-357,Mannam,10.146208,76.2546196,ai_enforcement,,,,,Ernakulam,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-EKM-0048,KL-KEL-KMVD-50-AICS-07-358,ThamaravalavuNorthParavoor,10.1498244,76.2421922,ai_enforcement,,,,,Ernakulam,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-EKM-0049,KL-KEL-KMVD-50-AICS-07-359,Manjali bridge,10.1534003,76.2730745,ai_enforcement,,,,,Ernakulam,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-EKM-0050,KL-KEL-KMVD-50-AICS-07-360,Athani,10.1556682,76.352835,ai_enforcement,,,,,Ernakulam,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-EKM-0051,KL-KEL-KMVD-50-AICS-07-361,"Nayathodu, Mattorairportroad",10.1635835,76.4037938,ai_enforcement,,,,,Ernakulam,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-EKM-0052,KL-KEL-KMVD-50-AICS-07-362,Mattoor,10.1700655,76.4307495,ai_enforcement,,,,,Ernakulam,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-EKM-0053,KL-KEL-KMVD-50-AICS-07-363,KaladyMalayattoorroad,10.1702164,76.4449203,ai_enforcement,,,,,Ernakulam,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-EKM-0054,KL-KEL-KMVD-50-AICS-07-364,Malliankara,10.1742599,76.181373,ai_enforcement,,,,,Ernakulam,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-EKM-0055,KL-KEL-KMVD-50-AICS-07-365,TELK–2,10.1780564,76.3781394,ai_enforcement,,,,,Ernakulam,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-EKM-0056,KL-KEL-KMVD-50-AICS-07-366,TELK-1,10.1780565,76.3781501,ai_enforcement,,,,,Ernakulam,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-EKM-0057,KL-KEL-KMVD-50-AICS-07-367,Moothakunnam,10.1828053,76.2048861,ai_enforcement,,,,,Ernakulam,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-EKM-0058,KL-KEL-KMVD-50-AICS-07-368,Vengoor,10.183973,76.4059552,ai_enforcement,,,,,Ernakulam,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-EKM-0059,KL-KEL-KMVD-50-AICS-07-370,Angadikadvu,10.1967274,76.3826562,ai_enforcement,,,,,Ernakulam,unverified,govt_list,,2026-12-20,
+KL-EKM-0060,KL-KEL-KMVD-50-AICS-07-371,Kidangoor,10.1984172,76.3960374,ai_enforcement,,,,,Ernakulam,unverified,govt_list,,2026-12-20,
+KL-EKM-0061,KL-KEL-KMVD-50-AICS-07-372,Karayamparambu – 1,10.2053278,76.3825742,ai_enforcement,,,,,Ernakulam,unverified,govt_list,,2026-12-20,
+KL-EKM-0062,KL-KEL-KMVD-50-AICS-07-373,Karayamparambu – 2,10.2055681,76.3820718,ai_enforcement,,,,,Ernakulam,unverified,govt_list,,2026-12-20,
+KL-TSR-0001,KL-KEL-KMVD-50-AICS-08-374,Valiyapanikan Thuruth,10.1968118,76.2006519,ai_enforcement,,,,,Thrissur,unverified,govt_list,,2026-12-20,
+KL-TSR-0002,KL-KEL-KMVD-50-AICS-08-375,Methala (Actual Location Arakulam),10.2125041,76.197451,ai_enforcement,,,,,Thrissur,unverified,govt_list,,2026-12-20,
+KL-TSR-0003,KL-KEL-KMVD-50-AICS-08-376,Ubazar-Eriyad,10.2281954,76.1745057,ai_enforcement,,,,,Thrissur,unverified,govt_list,,2026-12-20,
+KL-TSR-0004,KL-KEL-KMVD-50-AICS-08-377,North nada-Kodungalloor,10.2284536,76.1983165,ai_enforcement,,,,,Thrissur,unverified,govt_list,,2026-12-20,
+KL-TSR-0005,KL-KEL-KMVD-50-AICS-08-378,Maala,10.2405629,76.2714994,ai_enforcement,,,,,Thrissur,unverified,govt_list,,2026-12-20,
+KL-TSR-0006,KL-KEL-KMVD-50-AICS-08-379,Karupadanna(Konathkunn),10.2755239,76.2102196,ai_enforcement,,,,,Thrissur,unverified,govt_list,,2026-12-20,
+KL-TSR-0007,KL-KEL-KMVD-50-AICS-08-380,Mathilmoola,10.2814399,76.1707596,ai_enforcement,,,,,Thrissur,unverified,govt_list,,2026-12-20,
+KL-TSR-0008,KL-KEL-KMVD-50-AICS-08-381,Mathilakam,10.293174,76.1608167,ai_enforcement,,,,,Thrissur,unverified,govt_list,,2026-12-20,
+KL-TSR-0009,KL-KEL-KMVD-50-AICS-08-385,Edathirinji-Irinjalakuda,10.3408397,76.2032026,ai_enforcement,,,,,Thrissur,unverified,govt_list,,2026-12-20,
+KL-TSR-0010,KL-KEL-KMVD-50-AICS-08-386,RS road-Irinjalakuda(Don bosco view road),10.3436783,76.22512,ai_enforcement,,,,,Thrissur,unverified,govt_list,,2026-12-20,
+KL-TSR-0011,KL-KEL-KMVD-50-AICS-08-388,SN Nagar-Irinjalakuda,10.357114,76.218667,ai_enforcement,,,,,Thrissur,unverified,govt_list,,2026-12-20,
+KL-TSR-0012,KL-KEL-KMVD-50-AICS-08-389,Valappad,10.3966952,76.1157298,ai_enforcement,,,,,Thrissur,unverified,govt_list,,2026-12-20,
+KL-TSR-0013,KL-KEL-KMVD-50-AICS-08-391,Thalikulam,10.4399724,76.0951395,ai_enforcement,,,,,Thrissur,unverified,govt_list,,2026-12-20,
+KL-TSR-0014,KL-KEL-KMVD-50-AICS-08-392,Vadanappalli-Puthukulangara,10.4619204,76.0839318,ai_enforcement,,,,,Thrissur,unverified,govt_list,,2026-12-20,
+KL-TSR-0015,KL-KEL-KMVD-50-AICS-08-393,Arimbur,10.4976855,76.1517522,ai_enforcement,,,,,Thrissur,unverified,govt_list,,2026-12-20,
+KL-TSR-0016,KL-KEL-KMVD-50-AICS-08-394,Kuriyachira,10.4983722,76.2283705,ai_enforcement,,,,,Thrissur,unverified,govt_list,,2026-12-20,
+KL-TSR-0017,KL-KEL-KMVD-50-AICS-08-395,Chettupuzha Bridge,10.4988487,76.1642427,ai_enforcement,,,,,Thrissur,unverified,govt_list,,2026-12-20,
+KL-TSR-0018,KL-KEL-KMVD-50-AICS-08-396,Ancherichira,10.5047405,76.2468127,ai_enforcement,,,,,Thrissur,unverified,govt_list,,2026-12-20,
+KL-TSR-0019,KL-KEL-KMVD-50-AICS-08-397,Nadathara 2,10.5133372,76.258434,ai_enforcement,,,,,Thrissur,unverified,govt_list,,2026-12-20,
+KL-TSR-0020,KL-KEL-KMVD-50-AICS-08-398,Nadathara NH,10.5138647,76.2583522,ai_enforcement,,,,,Thrissur,unverified,govt_list,,2026-12-20,
+KL-TSR-0021,KL-KEL-KMVD-50-AICS-08-399,Nellikkunn,10.5139115,76.243587,ai_enforcement,,,,,Thrissur,unverified,govt_list,,2026-12-20,
+KL-TSR-0022,KL-KEL-KMVD-50-AICS-08-401,Chettuva M E S center junction,10.5243291,76.0499402,ai_enforcement,,,,,Thrissur,unverified,govt_list,,2026-12-20,
+KL-TSR-0023,KL-KEL-KMVD-50-AICS-08-402,"Round West, Thrissur",10.5248233,76.212008,ai_enforcement,,,,,Thrissur,unverified,govt_list,,2026-12-20,
+KL-TSR-0024,KL-KEL-KMVD-50-AICS-08-403,Kalathode,10.5265446,76.2535695,ai_enforcement,,,,,Thrissur,unverified,govt_list,,2026-12-20,
+KL-TSR-0025,KL-KEL-KMVD-50-AICS-08-406,Puzhakkal,10.5438947,76.1819512,ai_enforcement,,,,,Thrissur,unverified,govt_list,,2026-12-20,
+KL-TSR-0026,KL-KEL-KMVD-50-AICS-08-407,"Peringavu, Viyyur",10.5482799,76.2120063,ai_enforcement,,,,,Thrissur,unverified,govt_list,,2026-12-20,
+KL-TSR-0027,KL-KEL-KMVD-50-AICS-08-408,Vimala college,10.5521781,76.2267159,ai_enforcement,,,,,Thrissur,unverified,govt_list,,2026-12-20,
+KL-TSR-0028,KL-KEL-KMVD-50-AICS-08-409,"Manathala, Chavakkad",10.5881476,76.0157987,ai_enforcement,,,,,Thrissur,unverified,govt_list,,2026-12-20,
+KL-TSR-0029,KL-KEL-KMVD-50-AICS-08-410,"Thykkad, Guruvayur",10.5986412,76.0530009,ai_enforcement,,,,,Thrissur,unverified,govt_list,,2026-12-20,
+KL-TSR-0030,KL-KEL-KMVD-50-AICS-08-411,Mulamkunnathukaavu(Killannur),10.59963,76.2106117,ai_enforcement,,,,,Thrissur,unverified,govt_list,,2026-12-20,
+KL-TSR-0031,KL-KEL-KMVD-50-AICS-08-412,Athani bypass(Thrissur-Ottapalam road),10.6201171,76.2170267,ai_enforcement,,,,,Thrissur,unverified,govt_list,,2026-12-20,
+KL-TSR-0032,KL-KEL-KMVD-50-AICS-08-413,Choondal,10.6304921,76.0883223,ai_enforcement,,,,,Thrissur,unverified,govt_list,,2026-12-20,
+KL-TSR-0033,KL-KEL-KMVD-50-AICS-08-414,Kunnamkulam,10.6463695,76.0658423,ai_enforcement,,,,,Thrissur,unverified,govt_list,,2026-12-20,
+KL-TSR-0034,KL-KEL-KMVD-50-AICS-08-415,Chowannur,10.6546989,76.0801941,ai_enforcement,,,,,Thrissur,unverified,govt_list,,2026-12-20,
+KL-TSR-0035,KL-KEL-KMVD-50-AICS-08-416,Vellarakkad,10.6773816,76.120344,ai_enforcement,,,,,Thrissur,unverified,govt_list,,2026-12-20,
+KL-TSR-0036,KL-KEL-KMVD-50-AICS-08-417,Porkulam,10.680856,76.0705114,ai_enforcement,,,,,Thrissur,unverified,govt_list,,2026-12-20,
+KL-TSR-0037,KL-KEL-KMVD-50-AICS-08-418,Pazhayannur(Vazhakkod-Alathur road),10.6857094,76.4182702,ai_enforcement,,,,,Thrissur,unverified,govt_list,,2026-12-20,
+KL-TSR-0038,KL-KEL-KMVD-50-AICS-08-419,Aakkikavu - Perumbilavu,10.6932856,76.0916377,ai_enforcement,,,,,Thrissur,unverified,govt_list,,2026-12-20,
+KL-TSR-0039,KL-KEL-KMVD-50-AICS-08-420,Chelakkara(Vazhakod-Alathur road),10.6956359,76.3314065,ai_enforcement,,,,,Thrissur,unverified,govt_list,,2026-12-20,
+KL-TSR-0040,KL-KEL-KMVD-50-AICS-08-421,"Mulloorkara, Aattoor",10.7084414,76.280292,ai_enforcement,,,,,Thrissur,unverified,govt_list,,2026-12-20,
+KL-TSR-0041,KL-KEL-KMVD-50-AICS-08-422,Kadavaloor,10.7182252,76.0725787,ai_enforcement,,,,,Thrissur,unverified,govt_list,,2026-12-20,
+KL-TSR-0042,KL-KEL-KMVD-50-AICS-08-423,Thiruvilwamala(Pazhayannoor-Lakkidi road),10.73031,76.4270601,ai_enforcement,,,,,Thrissur,unverified,govt_list,,2026-12-20,
+KL-TSR-0043,KL-KEL-KMVD-50-AICS-08-424,Cheruthuruthy,10.7490788,76.2747445,ai_enforcement,,,,,Thrissur,unverified,govt_list,,2026-12-20,
+KL-TSR-0044,KL-KEL-KMVD-50-AICS-08-425,"Thalasseri, Aranattukara",10.7507917,76.2115867,ai_enforcement,,,,,Thrissur,unverified,govt_list,,2026-12-20,
+KL-PKD-0001,KL-KEL-KMVD-50-AICS-09-426,Vadakkancheri,10.5898996,76.4804941,ai_enforcement,,,,,Palakkad,unverified,govt_list,,2026-12-20,
+KL-PKD-0002,KL-KEL-KMVD-50-AICS-09-427,Ayinampadam,10.5939572,76.5915195,ai_enforcement,,,,,Palakkad,unverified,govt_list,,2026-12-20,
+KL-PKD-0003,KL-KEL-KMVD-50-AICS-09-428,Valliyode,10.5974251,76.4992015,ai_enforcement,,,,,Palakkad,unverified,govt_list,,2026-12-20,
+KL-PKD-0004,KL-KEL-KMVD-50-AICS-09-429,Mangalam Bridge,10.5999831,76.4891563,ai_enforcement,,,,,Palakkad,unverified,govt_list,,2026-12-20,
+KL-PKD-0005,KL-KEL-KMVD-50-AICS-09-430,Vattekkad,10.6108339,76.6752355,ai_enforcement,,,,,Palakkad,unverified,govt_list,,2026-12-20,
+KL-PKD-0006,KL-KEL-KMVD-50-AICS-09-431,Nedumani,10.6119022,76.7060531,ai_enforcement,,,,,Palakkad,unverified,govt_list,,2026-12-20,
+KL-PKD-0007,KL-KEL-KMVD-50-AICS-09-432,Ayakkad,10.6135763,76.4738409,ai_enforcement,,,,,Palakkad,unverified,govt_list,,2026-12-20,
+KL-PKD-0008,KL-KEL-KMVD-50-AICS-09-433,Keezhachira,10.6323608,76.6939795,ai_enforcement,,,,,Palakkad,unverified,govt_list,,2026-12-20,
+KL-PKD-0009,KL-KEL-KMVD-50-AICS-09-435,"Pazhayannur Road, Alathur",10.6484858,76.5363474,ai_enforcement,,,,,Palakkad,unverified,govt_list,,2026-12-20,
+KL-PKD-0010,KL-KEL-KMVD-50-AICS-09-436,Thathamangalam – Pallimukk,10.6826457,76.7001955,ai_enforcement,,,,,Palakkad,unverified,govt_list,,2026-12-20,
+KL-PKD-0011,KL-KEL-KMVD-50-AICS-09-437,BEML(Menom para Rd),10.794028,76.781087,ai_enforcement,,,,,Palakkad,unverified,govt_list,,2026-12-20,
+KL-PKD-0012,KL-KEL-KMVD-50-AICS-09-438,Paathikkal,10.732129,76.641843,ai_enforcement,,,,,Palakkad,unverified,govt_list,,2026-12-20,
+KL-PKD-0013,KL-KEL-KMVD-50-AICS-09-439,Panayoor,10.7136699,76.7340078,ai_enforcement,,,,,Palakkad,unverified,govt_list,,2026-12-20,
+KL-PKD-0014,KL-KEL-KMVD-50-AICS-09-440,Nalleppilly,10.7273446,76.7806967,ai_enforcement,,,,,Palakkad,unverified,govt_list,,2026-12-20,
+KL-PKD-0015,KL-KEL-KMVD-50-AICS-09-441,Kinassery,10.73392,76.6544518,ai_enforcement,,,,,Palakkad,unverified,govt_list,,2026-12-20,
+KL-PKD-0016,KL-KEL-KMVD-50-AICS-09-442,Kadumthuruthy,10.7390755,76.652642,ai_enforcement,,,,,Palakkad,unverified,govt_list,,2026-12-20,
+KL-PKD-0017,KL-KEL-KMVD-50-AICS-09-444,Kozhinjampara,10.743509,76.8307152,ai_enforcement,,,,,Palakkad,unverified,govt_list,,2026-12-20,
+KL-PKD-0018,KL-KEL-KMVD-50-AICS-09-445,Vavanoor,10.7595898,76.1305389,ai_enforcement,,,,,Palakkad,unverified,govt_list,,2026-12-20,
+KL-PKD-0019,KL-KEL-KMVD-50-AICS-09-446,Kottayi,10.7607219,76.5440993,ai_enforcement,,,,,Palakkad,unverified,govt_list,,2026-12-20,
+KL-PKD-0020,KL-KEL-KMVD-50-AICS-09-447,Manapullikkavu,10.7609772,76.6650277,ai_enforcement,,,,,Palakkad,unverified,govt_list,,2026-12-20,
+KL-PKD-0021,KL-KEL-KMVD-50-AICS-09-448,"Koottupatha, Marutha road",10.7675772,76.6944844,ai_enforcement,,,,,Palakkad,unverified,govt_list,,2026-12-20,
+KL-PKD-0022,KL-KEL-KMVD-50-AICS-09-449,"Koduvayoor Rd, Kuzhalmantham",10.716079,76.603115,ai_enforcement,,,,,Palakkad,unverified,govt_list,,2026-12-20,
+KL-PKD-0023,KL-KEL-KMVD-50-AICS-09-450,Chakkanthara,10.7696796,76.6397312,ai_enforcement,,,,,Palakkad,unverified,govt_list,,2026-12-20,
+KL-PKD-0024,KL-KEL-KMVD-50-AICS-09-452,"Thenariparamb, Koduvayur-Thrippallur Rd",10.646504,76.568361,ai_enforcement,,,,,Palakkad,unverified,govt_list,,2026-12-20,
+KL-PKD-0025,KL-KEL-KMVD-50-AICS-09-453,Mepparambu,10.7756283,76.6285494,ai_enforcement,,,,,Palakkad,unverified,govt_list,,2026-12-20,
+KL-PKD-0026,KL-KEL-KMVD-50-AICS-09-455,Pathirippala,10.7803058,76.4764205,ai_enforcement,,,,,Palakkad,unverified,govt_list,,2026-12-20,
+KL-PKD-0027,KL-KEL-KMVD-50-AICS-09-456,Nellukuthamkulam,10.67708,76.466931,ai_enforcement,,,,,Palakkad,unverified,govt_list,,2026-12-20,
+KL-PKD-0028,KL-KEL-KMVD-50-AICS-09-457,Chuvanna gate,10.7859896,76.2610321,ai_enforcement,,,,,Palakkad,unverified,govt_list,,2026-12-20,
+KL-PKD-0029,KL-KEL-KMVD-50-AICS-09-458,"Guruvayur road, Pattambi",10.7984675,76.1800418,ai_enforcement,,,,,Palakkad,unverified,govt_list,,2026-12-20,
+KL-PKD-0030,KL-KEL-KMVD-50-AICS-09-459,Mitranandapuram-Lakkidi,10.756351,76.436415,ai_enforcement,,,,,Palakkad,unverified,govt_list,,2026-12-20,
+KL-PKD-0031,KL-KEL-KMVD-50-AICS-09-460,Murikkumpatta,10.801699,76.4066844,ai_enforcement,,,,,Palakkad,unverified,govt_list,,2026-12-20,
+KL-PKD-0032,KL-KEL-KMVD-50-AICS-09-461,Parali check Post,10.8018116,76.5528269,ai_enforcement,,,,,Palakkad,unverified,govt_list,,2026-12-20,
+KL-PKD-0033,KL-KEL-KMVD-50-AICS-09-462,Mele Pattambi,10.8090125,76.1873015,ai_enforcement,,,,,Palakkad,unverified,govt_list,,2026-12-20,
+KL-PKD-0034,KL-KEL-KMVD-50-AICS-09-463,Pirayiri,10.769897,76.617767,ai_enforcement,,,,,Palakkad,unverified,govt_list,,2026-12-20,
+KL-PKD-0035,KL-KEL-KMVD-50-AICS-09-464,Vallapuzha,10.8396571,76.2511565,ai_enforcement,,,,,Palakkad,unverified,govt_list,,2026-12-20,
+KL-PKD-0036,KL-KEL-KMVD-50-AICS-09-465,Kongad,10.8602933,76.5079271,ai_enforcement,,,,,Palakkad,unverified,govt_list,,2026-12-20,
+KL-PKD-0037,KL-KEL-KMVD-50-AICS-09-466,Cherpalassery,10.8816349,76.318491,ai_enforcement,,,,,Palakkad,unverified,govt_list,,2026-12-20,
+KL-PKD-0038,KL-KEL-KMVD-50-AICS-09-467,Thiruvazhiyode,10.8947187,76.3881981,ai_enforcement,,,,,Palakkad,unverified,govt_list,,2026-12-20,
+KL-PKD-0039,KL-KEL-KMVD-50-AICS-09-468,Koppam Jn- Palakkad 100ft Rd,10.781601,76.659033,ai_enforcement,,,,,Palakkad,unverified,govt_list,,2026-12-20,
+KL-PKD-0040,KL-KEL-KMVD-50-AICS-09-469,Kanjirani(Kongad-Sreekrishnapuram Rd),10.899751,76.530788,ai_enforcement,,,,,Palakkad,unverified,govt_list,,2026-12-20,
+KL-PKD-0041,KL-KEL-KMVD-50-AICS-09-470,Kallanchola(Ponnamkode-Karakurishi Rd),10.944476,76.514589,ai_enforcement,,,,,Palakkad,unverified,govt_list,,2026-12-20,
+KL-PKD-0042,KL-KEL-KMVD-50-AICS-09-471,Thenkara(Mannarkkad-Aanakatti Rd),10.99853,76.470079,ai_enforcement,,,,,Palakkad,unverified,govt_list,,2026-12-20,
+KL-PKD-0043,KL-KEL-KMVD-50-AICS-09-472,Nellipuzha(Mannarkad-Anakatti Rd),10.99674,76.46945,ai_enforcement,,,,,Palakkad,unverified,govt_list,,2026-12-20,
+KL-PKD-0044,KL-KEL-KMVD-50-AICS-09-473,Alanalloor,11.0070675,76.3508093,ai_enforcement,,,,,Palakkad,unverified,govt_list,,2026-12-20,
+KL-PKD-0045,KL-KEL-KMVD-50-AICS-09-474,Kottappalla,11.0605388,76.3481663,ai_enforcement,,,,,Palakkad,unverified,govt_list,,2026-12-20,
+KL-MLP-0001,KL-KEL-KMVD-50-AICS-10-475,Kootumuchi,11.088412,75.868781,ai_enforcement,,,,,Malappuram,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-MLP-0002,KL-KEL-KMVD-50-AICS-10-476,Naduvattom,10.7695449,76.0150708,ai_enforcement,,,,,Malappuram,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-MLP-0003,KL-KEL-KMVD-50-AICS-10-477,Kariparamba,11.041908,75.898306,ai_enforcement,,,,,Malappuram,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-MLP-0004,KL-KEL-KMVD-50-AICS-10-478,"Kavil padi ,Edappal",10.8053098,76.0079801,ai_enforcement,,,,,Malappuram,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-MLP-0005,KL-KEL-KMVD-50-AICS-10-479,Parambilangadi,10.987125,75.994884,ai_enforcement,,,,,Malappuram,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-MLP-0006,KL-KEL-KMVD-50-AICS-10-480,Perunthallur,10.8424255,75.9449917,ai_enforcement,,,,,Malappuram,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-MLP-0007,KL-KEL-KMVD-50-AICS-10-481,Kadungathukund,10.939883,75.982135,ai_enforcement,,,,,Malappuram,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-MLP-0008,KL-KEL-KMVD-50-AICS-10-482,Kuttikalathani,10.925323,75.997456,ai_enforcement,,,,,Malappuram,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-MLP-0009,KL-KEL-KMVD-50-AICS-10-483,Kottapuram,10.8813178,76.0857491,ai_enforcement,,,,,Malappuram,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-MLP-0010,KL-KEL-KMVD-50-AICS-10-484,Pulamanthole,10.899838,76.1903065,ai_enforcement,,,,,Malappuram,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-MLP-0011,KL-KEL-KMVD-50-AICS-10-485,"Thazhepalam, Tirur",10.916645,75.9182096,ai_enforcement,,,,,Malappuram,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-MLP-0012,KL-KEL-KMVD-50-AICS-10-486,"Onappuda, Kulathoor",10.941303,76.1495703,ai_enforcement,,,,,Malappuram,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-MLP-0013,KL-KEL-KMVD-50-AICS-10-487,Moonnakkal,10.897823,76.077103,ai_enforcement,,,,,Malappuram,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-MLP-0014,KL-KEL-KMVD-50-AICS-10-488,"Amminikkad, School padi",10.967327,76.2739885,ai_enforcement,,,,,Malappuram,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-MLP-0015,KL-KEL-KMVD-50-AICS-10-489,Manathumangalam,10.995808,76.222475,ai_enforcement,,,,,Malappuram,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-MLP-0016,KL-KEL-KMVD-50-AICS-10-490,"Nadakkavu, Tanur",10.9715196,75.8830613,ai_enforcement,,,,,Malappuram,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-MLP-0017,KL-KEL-KMVD-50-AICS-10-491,Perinthalmanna,10.9739366,76.23663,ai_enforcement,,,,,Malappuram,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-MLP-0018,KL-KEL-KMVD-50-AICS-10-492,"JubileeJn, Angadippuram",10.9758588,76.2121076,ai_enforcement,,,,,Malappuram,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-MLP-0019,KL-KEL-KMVD-50-AICS-10-493,padapparambu,10.988062,76.1067626,ai_enforcement,,,,,Malappuram,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-MLP-0020,KL-KEL-KMVD-50-AICS-10-494,Thadathil valavu,10.990823,76.1767303,ai_enforcement,,,,,Malappuram,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-MLP-0021,KL-KEL-KMVD-50-AICS-10-495,Edarikode,10.9920809,75.9798434,ai_enforcement,,,,,Malappuram,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-MLP-0022,KL-KEL-KMVD-50-AICS-10-496,Kodakkal,10.851352,76.027689,ai_enforcement,,,,,Malappuram,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-MLP-0023,KL-KEL-KMVD-50-AICS-10-497,Chattiparambu,10.9990592,76.0889117,ai_enforcement,,,,,Malappuram,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-MLP-0024,KL-KEL-KMVD-50-AICS-10-498,Puthurbridge,11.0059765,76.0125341,ai_enforcement,,,,,Malappuram,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-MLP-0025,KL-KEL-KMVD-50-AICS-10-499,Perunthallur2,10.837815,75.946806,ai_enforcement,,,,,Malappuram,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-MLP-0026,KL-KEL-KMVD-50-AICS-10-500,"Mankada, Verumpulakkal",11.027564,76.1697813,ai_enforcement,,,,,Malappuram,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-MLP-0027,KL-KEL-KMVD-50-AICS-10-501,Koottilangadi,11.0338985,76.0998075,ai_enforcement,,,,,Malappuram,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-MLP-0028,KL-KEL-KMVD-50-AICS-10-502,Nooradi bridge,11.0389752,76.0692699,ai_enforcement,,,,,Malappuram,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-MLP-0029,KL-KEL-KMVD-50-AICS-10-503,Parappanangadi,11.0423916,75.8614466,ai_enforcement,,,,,Malappuram,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-MLP-0030,KL-KEL-KMVD-50-AICS-10-504,Kuttalur,11.0522243,75.9922435,ai_enforcement,,,,,Malappuram,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-MLP-0031,KL-KEL-KMVD-50-AICS-10-505,"KKJn, Biyyam",10.786412,75.951539,ai_enforcement,,,,,Malappuram,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-MLP-0032,KL-KEL-KMVD-50-AICS-10-506,"Konompara, Melmuri",11.0640438,76.0782104,ai_enforcement,,,,,Malappuram,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-MLP-0033,KL-KEL-KMVD-50-AICS-10-507,Marancheri,10.758934,75.966826,ai_enforcement,,,,,Malappuram,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-MLP-0034,KL-KEL-KMVD-50-AICS-10-508,Kolathuparamba(Kottakkal-Malappuram road),11.015905,76.014906,ai_enforcement,,,,,Malappuram,unverified,govt_list,,2026-12-20,
+KL-MLP-0035,KL-KEL-KMVD-50-AICS-10-509,"Kodakkallu, Kunnumpuram",11.0791782,75.9497724,ai_enforcement,,,,,Malappuram,unverified,govt_list,,2026-12-20,
+KL-MLP-0036,KL-KEL-KMVD-50-AICS-10-510,Pandikkad(Payyapramba),11.103687,76.2300951,ai_enforcement,,,,,Malappuram,unverified,govt_list,,2026-12-20,
+KL-MLP-0037,KL-KEL-KMVD-50-AICS-10-511,Vazhaparapadi,11.1083144,76.1216377,ai_enforcement,,,,,Malappuram,unverified,govt_list,,2026-12-20,
+KL-MLP-0038,KL-KEL-KMVD-50-AICS-10-512,"Thurakkal, Manjeri",11.1197107,76.1129682,ai_enforcement,,,,,Malappuram,unverified,govt_list,,2026-12-20,
+KL-MLP-0039,KL-KEL-KMVD-50-AICS-10-513,Kadappadi valluvampuram,11.1273662,76.0475671,ai_enforcement,,,,,Malappuram,unverified,govt_list,,2026-12-20,
+KL-MLP-0040,KL-KEL-KMVD-50-AICS-10-514,Changaramkulam,10.736071,76.028617,ai_enforcement,,,,,Malappuram,unverified,govt_list,,2026-12-20,
+KL-MLP-0041,KL-KEL-KMVD-50-AICS-10-515,"Nelli parambu, Manjeri",11.1306266,76.114212,ai_enforcement,,,,,Malappuram,unverified,govt_list,,2026-12-20,
+KL-MLP-0042,KL-KEL-KMVD-50-AICS-10-516,Kodangad (Kozhikode-Malappuram road),11.140534,75.9763733,ai_enforcement,,,,,Malappuram,unverified,govt_list,,2026-12-20,
+KL-MLP-0043,KL-KEL-KMVD-50-AICS-10-517,"Alungal, pulikkal",11.1685592,75.9277066,ai_enforcement,,,,,Malappuram,unverified,govt_list,,2026-12-20,
+KL-MLP-0044,KL-KEL-KMVD-50-AICS-10-518,"Muchikachola, Naduvath",11.2090312,76.2263042,ai_enforcement,,,,,Malappuram,unverified,govt_list,,2026-12-20,
+KL-MLP-0045,KL-KEL-KMVD-50-AICS-10-519,"Cherumon,Edavanna",11.2250824,76.1460753,ai_enforcement,,,,,Malappuram,unverified,govt_list,,2026-12-20,
+KL-MLP-0046,KL-KEL-KMVD-50-AICS-10-520,Arekode,11.239719,76.0466381,ai_enforcement,,,,,Malappuram,unverified,govt_list,,2026-12-20,
+KL-MLP-0047,KL-KEL-KMVD-50-AICS-10-521,Edavannapara,11.2454836,75.9737879,ai_enforcement,,,,,Malappuram,unverified,govt_list,,2026-12-20,
+KL-MLP-0048,KL-KEL-KMVD-50-AICS-10-522,Thazhe chandhakunnu(Janathapadi padikkunn),11.2841601,76.2373321,ai_enforcement,,,,,Malappuram,unverified,govt_list,,2026-12-20,
+KL-MLP-0049,KL-KEL-KMVD-50-AICS-10-523,Palunda,11.3460552,76.2859471,ai_enforcement,,,,,Malappuram,unverified,govt_list,,2026-12-20,
+KL-KKD-0001,KL-KEL-KMVD-50-AICS-11-524,Nallalam,11.1684836,75.830626,ai_enforcement,,,,,Kozhikode,unverified,govt_list,,2026-12-20,
+KL-KKD-0002,KL-KEL-KMVD-50-AICS-11-525,Beypore,11.1705624,75.8060496,ai_enforcement,,,,,Kozhikode,unverified,govt_list,,2026-12-20,
+KL-KKD-0003,KL-KEL-KMVD-50-AICS-11-526,Nallur,11.171417,75.8392795,ai_enforcement,,,,,Kozhikode,unverified,govt_list,,2026-12-20,
+KL-KKD-0004,KL-KEL-KMVD-50-AICS-11-527,Mathottam,11.210226,75.7978085,ai_enforcement,,,,,Kozhikode,unverified,govt_list,,2026-12-20,
+KL-KKD-0005,KL-KEL-KMVD-50-AICS-11-528,Kallayi,11.23285,75.7890086,ai_enforcement,,,,,Kozhikode,unverified,govt_list,,2026-12-20,
+KL-KKD-0006,KL-KEL-KMVD-50-AICS-11-529,Vaidyarangadi(Palakkad road),11.178204,75.879253,ai_enforcement,,,,,Kozhikode,unverified,govt_list,,2026-12-20,
+KL-KKD-0007,KL-KEL-KMVD-50-AICS-11-531,Calicut beach,11.2524414,75.7710548,ai_enforcement,,,,,Kozhikode,unverified,govt_list,,2026-12-20,
+KL-KKD-0008,KL-KEL-KMVD-50-AICS-11-534,Mananchira,11.2560168,75.7789798,ai_enforcement,,,,,Kozhikode,unverified,govt_list,,2026-12-20,
+KL-KKD-0009,KL-KEL-KMVD-50-AICS-11-535,Narikkuni,11.367075,75.862449,ai_enforcement,,,,,Kozhikode,unverified,govt_list,,2026-12-20,
+KL-KKD-0010,KL-KEL-KMVD-50-AICS-11-536,Anakuzhikara(Kuttikattur),11.2666833,75.8842633,ai_enforcement,,,,,Kozhikode,unverified,govt_list,,2026-12-20,
+KL-KKD-0011,KL-KEL-KMVD-50-AICS-11-537,Kavil(Omasseri-Koduvalli Rd),11.36848,75.929739,ai_enforcement,,,,,Kozhikode,unverified,govt_list,,2026-12-20,
+KL-KKD-0012,KL-KEL-KMVD-50-AICS-11-538,Ramanattukara West(Ferok road),11.179588,75.853828,ai_enforcement,,,,,Kozhikode,unverified,govt_list,,2026-12-20,
+KL-KKD-0013,KL-KEL-KMVD-50-AICS-11-539,Chevarambalam,11.2769294,75.8090819,ai_enforcement,,,,,Kozhikode,unverified,govt_list,,2026-12-20,
+KL-KKD-0014,KL-KEL-KMVD-50-AICS-11-540,Vellimadukunnu,11.2929812,75.8225989,ai_enforcement,,,,,Kozhikode,unverified,govt_list,,2026-12-20,
+KL-KKD-0015,KL-KEL-KMVD-50-AICS-11-541,Kunnamangalam,11.3041606,75.8720608,ai_enforcement,,,,,Kozhikode,unverified,govt_list,,2026-12-20,
+KL-KKD-0016,KL-KEL-KMVD-50-AICS-11-542,Pavangad,11.3080838,75.7585692,ai_enforcement,,,,,Kozhikode,unverified,govt_list,,2026-12-20,
+KL-KKD-0017,KL-KEL-KMVD-50-AICS-11-543,Mukkam(Kodiyathur),11.3175814,75.9963532,ai_enforcement,,,,,Kozhikode,unverified,govt_list,,2026-12-20,
+KL-KKD-0018,KL-KEL-KMVD-50-AICS-11-544,Kattangal,11.3189273,75.9408863,ai_enforcement,,,,,Kozhikode,unverified,govt_list,,2026-12-20,
+KL-KKD-0019,KL-KEL-KMVD-50-AICS-11-545,Poonoor (Actual Location name - Eranhikkal),11.3343452,75.7636489,ai_enforcement,,,,,Kozhikode,unverified,govt_list,,2026-12-20,
+KL-KKD-0020,KL-KEL-KMVD-50-AICS-11-546,"Madrasa Bazar, Koduvalli",11.3449823,75.9002766,ai_enforcement,,,,,Kozhikode,unverified,govt_list,,2026-12-20,
+KL-KKD-0021,KL-KEL-KMVD-50-AICS-11-547,Puladikkunn Jn(Eranhikkal-Puladikkunn road),11.333988,75.76279,ai_enforcement,,,,,Kozhikode,unverified,govt_list,,2026-12-20,
+KL-KKD-0022,KL-KEL-KMVD-50-AICS-11-548,Pantheernkaav(Mankav road),11.230238,75.84634,ai_enforcement,,,,,Kozhikode,unverified,govt_list,,2026-12-20,
+KL-KKD-0023,KL-KEL-KMVD-50-AICS-11-549,Puthoormadam(Perumanna pantheernakav road),11.236431,75.867988,ai_enforcement,,,,,Kozhikode,unverified,govt_list,,2026-12-20,
+KL-KKD-0024,KL-KEL-KMVD-50-AICS-11-550,Vattakkundungal,11.4019976,75.9279973,ai_enforcement,,,,,Kozhikode,unverified,govt_list,,2026-12-20,
+KL-KKD-0025,KL-KEL-KMVD-50-AICS-11-551,Karikkamkulam(Kakkdoi-Eranhipalam road),11.291377,75.789094,ai_enforcement,,,,,Kozhikode,unverified,govt_list,,2026-12-20,
+KL-KKD-0026,KL-KEL-KMVD-50-AICS-11-552,Nanmanda,11.4196956,75.8311491,ai_enforcement,,,,,Kozhikode,unverified,govt_list,,2026-12-20,
+KL-KKD-0027,KL-KEL-KMVD-50-AICS-11-553,Erakkulam(Vengeri-Balusseri road),11.321614,75.804377,ai_enforcement,,,,,Kozhikode,unverified,govt_list,,2026-12-20,
+KL-KKD-0028,KL-KEL-KMVD-50-AICS-11-554,Thazhe Omasseri,11.4359625,75.902343,ai_enforcement,,,,,Kozhikode,unverified,govt_list,,2026-12-20,
+KL-KKD-0029,KL-KEL-KMVD-50-AICS-11-555,Balusseri,11.447831,75.8259111,ai_enforcement,,,,,Kozhikode,unverified,govt_list,,2026-12-20,
+KL-KKD-0030,KL-KEL-KMVD-50-AICS-11-556,Vattoli bazar,11.4478408,75.860113,ai_enforcement,,,,,Kozhikode,unverified,govt_list,,2026-12-20,
+KL-KKD-0031,KL-KEL-KMVD-50-AICS-11-557,Ulliyeri,11.4490159,75.7744452,ai_enforcement,,,,,Kozhikode,unverified,govt_list,,2026-12-20,
+KL-KKD-0032,KL-KEL-KMVD-50-AICS-11-558,Purakkatteri(Atholi-NH road),11.342558,75.760904,ai_enforcement,,,,,Kozhikode,unverified,govt_list,,2026-12-20,
+KL-KKD-0033,KL-KEL-KMVD-50-AICS-11-559,Engapuzha,11.4687164,75.969365,ai_enforcement,,,,,Kozhikode,unverified,govt_list,,2026-12-20,
+KL-KKD-0034,KL-KEL-KMVD-50-AICS-11-560,Korappuzha(Kozhikode city-Vengalam Road),11.359801,75.742052,ai_enforcement,,,,,Kozhikode,unverified,govt_list,,2026-12-20,
+KL-KKD-0035,KL-KEL-KMVD-50-AICS-11-561,Naduvanoor,11.4813869,75.7748398,ai_enforcement,,,,,Kozhikode,unverified,govt_list,,2026-12-20,
+KL-KKD-0036,KL-KEL-KMVD-50-AICS-11-562,Payyoli Beach road,11.512781,75.612925,ai_enforcement,,,,,Kozhikode,unverified,govt_list,,2026-12-20,
+KL-KKD-0037,KL-KEL-KMVD-50-AICS-11-563,Kizhur,11.5217922,75.6337841,ai_enforcement,,,,,Kozhikode,unverified,govt_list,,2026-12-20,
+KL-KKD-0038,KL-KEL-KMVD-50-AICS-11-564,Meppayyur,11.5292994,75.7079807,ai_enforcement,,,,,Kozhikode,unverified,govt_list,,2026-12-20,
+KL-KKD-0039,KL-KEL-KMVD-50-AICS-11-565,Thiruvangoor(Atholi-Thiruvangoor Jn road),11.383603,75.7383001,ai_enforcement,,,,,Kozhikode,unverified,govt_list,,2026-12-20,
+KL-KKD-0040,KL-KEL-KMVD-50-AICS-11-566,Kakkad,11.552718,75.7631417,ai_enforcement,,,,,Kozhikode,unverified,govt_list,,2026-12-20,
+KL-KKD-0041,KL-KEL-KMVD-50-AICS-11-567,Pannimukku,11.5644508,75.7232368,ai_enforcement,,,,,Kozhikode,unverified,govt_list,,2026-12-20,
+KL-KKD-0042,KL-KEL-KMVD-50-AICS-11-568,Perambra,11.5653784,75.7557163,ai_enforcement,,,,,Kozhikode,unverified,govt_list,,2026-12-20,
+KL-KKD-0043,KL-KEL-KMVD-50-AICS-11-569,Sand Banks Road-Vadakara,11.590646,75.581227,ai_enforcement,,,,,Kozhikode,unverified,govt_list,,2026-12-20,
+KL-KKD-0044,KL-KEL-KMVD-50-AICS-11-570,Thiruvallur,11.5906214,75.669959,ai_enforcement,,,,,Kozhikode,unverified,govt_list,,2026-12-20,
+KL-KKD-0045,KL-KEL-KMVD-50-AICS-11-571,2/6 Koothali,11.5922584,75.7667704,ai_enforcement,,,,,Kozhikode,unverified,govt_list,,2026-12-20,
+KL-KKD-0046,KL-KEL-KMVD-50-AICS-11-572,Vadakara Old bus stand,11.5965001,75.589191,ai_enforcement,,,,,Kozhikode,unverified,govt_list,,2026-12-20,
+KL-KKD-0047,KL-KEL-KMVD-50-AICS-11-573,Peruvattam Thaazha(Vadakara town road),11.608133,75.580708,ai_enforcement,,,,,Kozhikode,unverified,govt_list,,2026-12-20,
+KL-KKD-0048,KL-KEL-KMVD-50-AICS-11-574,Villiappally,11.6239702,75.6269277,ai_enforcement,,,,,Kozhikode,unverified,govt_list,,2026-12-20,
+KL-KKD-0049,KL-KEL-KMVD-50-AICS-11-575,"Kuyimbil, Paleri",11.6246159,75.7569538,ai_enforcement,,,,,Kozhikode,unverified,govt_list,,2026-12-20,
+KL-KKD-0050,KL-KEL-KMVD-50-AICS-11-576,Cheriyakumbalam,11.6452441,75.7548728,ai_enforcement,,,,,Kozhikode,unverified,govt_list,,2026-12-20,
+KL-KKD-0051,KL-KEL-KMVD-50-AICS-11-577,Kuttiadi,11.6513964,75.7501973,ai_enforcement,,,,,Kozhikode,unverified,govt_list,,2026-12-20,
+KL-KKD-0052,KL-KEL-KMVD-50-AICS-11-578,Orkkaterry,11.654627,75.6045249,ai_enforcement,,,,,Kozhikode,unverified,govt_list,,2026-12-20,
+KL-KKD-0053,KL-KEL-KMVD-50-AICS-11-579,Edacheri,11.6637881,75.6225818,ai_enforcement,,,,,Kozhikode,unverified,govt_list,,2026-12-20,
+KL-KKD-0054,KL-KEL-KMVD-50-AICS-11-580,"Paikkalangadi, Thottilpalam",11.6716551,75.7700029,ai_enforcement,,,,,Kozhikode,unverified,govt_list,,2026-12-20,
+KL-KKD-0055,KL-KEL-KMVD-50-AICS-11-581,Kappad(Thiruvangoor-Kappad beach road),11.380664,75.725784,ai_enforcement,,,,,Kozhikode,unverified,govt_list,,2026-12-20,
+KL-KKD-0056,KL-KEL-KMVD-50-AICS-11-582,Kakkattil,11.6785905,75.7006596,ai_enforcement,,,,,Kozhikode,unverified,govt_list,,2026-12-20,
+KL-KKD-0057,KL-KEL-KMVD-50-AICS-11-583,Meppayil(Meppayil-Vadakara town road),11.589991,75.604843,ai_enforcement,,,,,Kozhikode,unverified,govt_list,,2026-12-20,
+KL-KKD-0058,KL-KEL-KMVD-50-AICS-11-584,Nadapuram,11.6862882,75.6557102,ai_enforcement,,,,,Kozhikode,unverified,govt_list,,2026-12-20,
+KL-KKD-0059,KL-KEL-KMVD-50-AICS-11-585,Kallachi,11.6883248,75.6705233,ai_enforcement,,,,,Kozhikode,unverified,govt_list,,2026-12-20,
+KL-KKD-0060,KL-KEL-KMVD-50-AICS-11-586,"Chettuvetti, Nadapuram",11.689381,75.6509827,ai_enforcement,,,,,Kozhikode,unverified,govt_list,,2026-12-20,
+KL-WYD-0001,KL-KEL-KMVD-50-AICS-12-587,Lakkidi,11.5178294,76.021165,ai_enforcement,,,,,Wayanad,unverified,govt_list,,2026-12-20,
+KL-WYD-0002,KL-KEL-KMVD-50-AICS-12-588,"Chithragiri, Vaduvanchal",11.5542364,76.2238312,ai_enforcement,,,,,Wayanad,unverified,govt_list,,2026-12-20,
+KL-WYD-0003,KL-KEL-KMVD-50-AICS-12-589,Vaduvanchal,11.5598742,76.2242664,ai_enforcement,,,,,Wayanad,unverified,govt_list,,2026-12-20,
+KL-WYD-0004,KL-KEL-KMVD-50-AICS-12-590,Meppadi,11.562278,76.125484,ai_enforcement,,,,,Wayanad,unverified,govt_list,,2026-12-20,
+KL-WYD-0005,KL-KEL-KMVD-50-AICS-12-591,Kalpetta,11.6075182,76.0834226,ai_enforcement,,,,,Wayanad,unverified,govt_list,,2026-12-20,
+KL-WYD-0006,KL-KEL-KMVD-50-AICS-12-592,Ambalavayal,11.6232818,76.2109881,ai_enforcement,,,,,Wayanad,unverified,govt_list,,2026-12-20,
+KL-WYD-0007,KL-KEL-KMVD-50-AICS-12-593,Kainatti,11.634705,76.0885379,ai_enforcement,,,,,Wayanad,unverified,govt_list,,2026-12-20,
+KL-WYD-0008,KL-KEL-KMVD-50-AICS-12-594,Muttil,11.641189,76.1074008,ai_enforcement,,,,,Wayanad,unverified,govt_list,,2026-12-20,
+KL-WYD-0009,KL-KEL-KMVD-50-AICS-12-595,Sulthan Bathery,11.658445,76.2475233,ai_enforcement,,,,,Wayanad,unverified,govt_list,,2026-12-20,
+KL-WYD-0010,KL-KEL-KMVD-50-AICS-12-597,Kaippanchery,11.6636712,76.268158,ai_enforcement,,,,,Wayanad,unverified,govt_list,,2026-12-20,
+KL-WYD-0011,KL-KEL-KMVD-50-AICS-12-598,"Kottakunnu, Sulthan Bathery",11.6683653,76.2693808,ai_enforcement,,,,,Wayanad,unverified,govt_list,,2026-12-20,
+KL-WYD-0012,KL-KEL-KMVD-50-AICS-12-599,Kambalakkad,11.6699978,76.0793567,ai_enforcement,,,,,Wayanad,unverified,govt_list,,2026-12-20,
+KL-WYD-0013,KL-KEL-KMVD-50-AICS-12-600,KSRTC Dipo,11.6726939,76.258953,ai_enforcement,,,,,Wayanad,unverified,govt_list,,2026-12-20,
+KL-WYD-0014,KL-KEL-KMVD-50-AICS-12-601,Padinjarathara 2,11.6736457,75.971324,ai_enforcement,,,,,Wayanad,unverified,govt_list,,2026-12-20,
+KL-WYD-0015,KL-KEL-KMVD-50-AICS-12-602,"Kambalakkad, Pallimukku",11.6837834,76.076995,ai_enforcement,,,,,Wayanad,unverified,govt_list,,2026-12-20,
+KL-WYD-0016,KL-KEL-KMVD-50-AICS-12-603,Padinjarathara,11.6840637,75.9745167,ai_enforcement,,,,,Wayanad,unverified,govt_list,,2026-12-20,
+KL-WYD-0017,KL-KEL-KMVD-50-AICS-12-604,Kenichira,11.7237687,76.1508707,ai_enforcement,,,,,Wayanad,unverified,govt_list,,2026-12-20,
+KL-WYD-0018,KL-KEL-KMVD-50-AICS-12-605,"Karimbummal, Panamaram",11.7316431,76.0733438,ai_enforcement,,,,,Wayanad,unverified,govt_list,,2026-12-20,
+KL-WYD-0019,KL-KEL-KMVD-50-AICS-12-606,"Pazhanchana, Vellamunda",11.731847,75.9515856,ai_enforcement,,,,,Wayanad,unverified,govt_list,,2026-12-20,
+KL-WYD-0020,KL-KEL-KMVD-50-AICS-12-607,Tharuvana,11.7380279,75.9780724,ai_enforcement,,,,,Wayanad,unverified,govt_list,,2026-12-20,
+KL-WYD-0021,KL-KEL-KMVD-50-AICS-12-608,Nadavayal,11.7391906,76.1209416,ai_enforcement,,,,,Wayanad,unverified,govt_list,,2026-12-20,
+KL-WYD-0022,KL-KEL-KMVD-50-AICS-12-610,Panamaram bridge,11.741347,76.072054,ai_enforcement,,,,,Wayanad,unverified,govt_list,,2026-12-20,
+KL-WYD-0023,KL-KEL-KMVD-50-AICS-12-611,"Payode, Manthavady",11.7909933,76.0020105,ai_enforcement,,,,,Wayanad,unverified,govt_list,,2026-12-20,
+KL-WYD-0024,KL-KEL-KMVD-50-AICS-12-612,"Thalassery road, Manthavady",11.8131417,75.9946528,ai_enforcement,,,,,Wayanad,unverified,govt_list,,2026-12-20,
+KL-WYD-0025,KL-KEL-KMVD-50-AICS-12-613,"Vayalkarara, Kattikulam",11.8421972,76.057265,ai_enforcement,,,,,Wayanad,unverified,govt_list,,2026-12-20,
+KL-KNR-0001,KL-KEL-KMVD-50-AICS-13-614,"Parimadam, new Mahe",11.7090935,75.5285023,ai_enforcement,,,,,Kannur,unverified,govt_list,,2026-12-20,
+KL-KNR-0002,KL-KEL-KMVD-50-AICS-13-617,Koduvalli gate NH( Kannur Kozhikode road),11.7664752,75.4780014,ai_enforcement,,,,,Kannur,unverified,govt_list,,2026-12-20,
+KL-KNR-0003,KL-KEL-KMVD-50-AICS-13-618,Koduvalli gate NH(Kozhikode Kannur road),11.7678483,75.4779841,ai_enforcement,,,,,Kannur,unverified,govt_list,,2026-12-20,
+KL-KNR-0004,KL-KEL-KMVD-50-AICS-13-619,Koothuparmba (Iritty Thalassery road),11.830353,75.566231,ai_enforcement,,,,,Kannur,unverified,govt_list,,2026-12-20,
+KL-KNR-0005,KL-KEL-KMVD-50-AICS-13-620,Thottada,11.85321,75.4144505,ai_enforcement,,,,,Kannur,unverified,govt_list,,2026-12-20,
+KL-KNR-0006,KL-KEL-KMVD-50-AICS-13-621,Thayil,11.8576653,75.3905845,ai_enforcement,,,,,Kannur,unverified,govt_list,,2026-12-20,
+KL-KNR-0007,KL-KEL-KMVD-50-AICS-13-622,Mele chovva(Mattannur Kannur road),11.8715848,75.3963422,ai_enforcement,,,,,Kannur,unverified,govt_list,,2026-12-20,
+KL-KNR-0008,KL-KEL-KMVD-50-AICS-13-623,Mele chovva,11.8716127,75.3970265,ai_enforcement,,,,,Kannur,unverified,govt_list,,2026-12-20,
+KL-KNR-0009,KL-KEL-KMVD-50-AICS-13-624,Muneeswaram Kovil Road,11.8737952,75.3648651,ai_enforcement,,,,,Kannur,unverified,govt_list,,2026-12-20,
+KL-KNR-0010,KL-KEL-KMVD-50-AICS-13-625,chalad(kannur valapattanam road),11.8804855,75.3549242,ai_enforcement,,,,,Kannur,unverified,govt_list,,2026-12-20,
+KL-KNR-0011,KL-KEL-KMVD-50-AICS-13-626,Ancharakandi (airport Kannur town road),11.8805577,75.5065498,ai_enforcement,,,,,Kannur,unverified,govt_list,,2026-12-20,
+KL-KNR-0012,KL-KEL-KMVD-50-AICS-13-627,Thalap,11.8855771,75.3724035,ai_enforcement,,,,,Kannur,unverified,govt_list,,2026-12-20,
+KL-KNR-0013,KL-KEL-KMVD-50-AICS-13-628,Chakkarakkal (Kannur Mattannur road),11.8890056,75.4749554,ai_enforcement,,,,,Kannur,unverified,govt_list,,2026-12-20,
+KL-KNR-0014,KL-KEL-KMVD-50-AICS-13-629,Uravachal (Thalasseri Mattannur road),11.896022,75.5848623,ai_enforcement,,,,,Kannur,unverified,govt_list,,2026-12-20,
+KL-KNR-0015,KL-KEL-KMVD-50-AICS-13-630,Chathurakinar (Mattannur Kannur town road),11.9002026,75.4177261,ai_enforcement,,,,,Kannur,unverified,govt_list,,2026-12-20,
+KL-KNR-0016,KL-KEL-KMVD-50-AICS-13-631,Puthiyatheru (Kannur Kasargod road),11.9159266,75.3603604,ai_enforcement,,,,,Kannur,unverified,govt_list,,2026-12-20,
+KL-KNR-0017,KL-KEL-KMVD-50-AICS-13-632,Mattannoor hospital jn(Thalasseri Iritty road),11.928776,75.5722341,ai_enforcement,,,,,Kannur,unverified,govt_list,,2026-12-20,
+KL-KNR-0018,KL-KEL-KMVD-50-AICS-13-633,Chalode (Mattannur Kannur road),11.9295082,75.5041523,ai_enforcement,,,,,Kannur,unverified,govt_list,,2026-12-20,
+KL-KNR-0019,KL-KEL-KMVD-50-AICS-13-634,Mattannur (Mattannur airport road),11.9312353,75.570094,ai_enforcement,,,,,Kannur,unverified,govt_list,,2026-12-20,
+KL-KNR-0020,KL-KEL-KMVD-50-AICS-13-635,"Mattool south,(pazhayangadi matool road)",11.9547775,75.2976538,ai_enforcement,,,,,Kannur,unverified,govt_list,,2026-12-20,
+KL-KNR-0021,KL-KEL-KMVD-50-AICS-13-636,Mangattuparamb,11.984387,75.365851,ai_enforcement,,,,,Kannur,unverified,govt_list,,2026-12-20,
+KL-KNR-0022,KL-KEL-KMVD-50-AICS-13-637,Keeriyad,11.926778,75.358927,ai_enforcement,,,,,Kannur,unverified,govt_list,,2026-12-20,
+KL-KNR-0023,KL-KEL-KMVD-50-AICS-13-638,Punnad(Iritty Kannur road),11.9640264,75.6555858,ai_enforcement,,,,,Kannur,unverified,govt_list,,2026-12-20,
+KL-KNR-0024,KL-KEL-KMVD-50-AICS-13-639,Kambil,11.9667248,75.3966976,ai_enforcement,,,,,Kannur,unverified,govt_list,,2026-12-20,
+KL-KNR-0025,KL-KEL-KMVD-50-AICS-13-640,Payancherimukku (Paiancheri junction Peravoor road),11.9828667,75.6765888,ai_enforcement,,,,,Kannur,unverified,govt_list,,2026-12-20,
+KL-KNR-0026,KL-KEL-KMVD-50-AICS-13-641,Payincheri ( Peravoor Payincheri junction),11.9830851,75.6763749,ai_enforcement,,,,,Kannur,unverified,govt_list,,2026-12-20,
+KL-KNR-0027,KL-KEL-KMVD-50-AICS-13-642,Iritty (Thalassery Iritty bridge),11.9877967,75.676975,ai_enforcement,,,,,Kannur,unverified,govt_list,,2026-12-20,
+KL-KNR-0028,KL-KEL-KMVD-50-AICS-13-643,Iritty (Iritty bridge Thalassery road),11.9879909,75.6766897,ai_enforcement,,,,,Kannur,unverified,govt_list,,2026-12-20,
+KL-KNR-0029,KL-KEL-KMVD-50-AICS-13-644,Irikkur (Irrikkur Thaliparamb road),11.9912659,75.5486746,ai_enforcement,,,,,Kannur,unverified,govt_list,,2026-12-20,
+KL-KNR-0030,KL-KEL-KMVD-50-AICS-13-645,Mayyil,11.9941168,75.4493131,ai_enforcement,,,,,Kannur,unverified,govt_list,,2026-12-20,
+KL-KNR-0031,KL-KEL-KMVD-50-AICS-13-646,Puthiyangadi (Chootad beach Mattool road),12.0201885,75.2452514,ai_enforcement,,,,,Kannur,unverified,govt_list,,2026-12-20,
+KL-KNR-0032,KL-KEL-KMVD-50-AICS-13-647,"Pazhangadi - 2,(Payyannur Kannur road)",12.0244983,75.2667814,ai_enforcement,,,,,Kannur,unverified,govt_list,,2026-12-20,
+KL-KNR-0033,KL-KEL-KMVD-50-AICS-13-648,"Pazhayangadi,(Kannur Payyannur road )",12.0246816,75.2666936,ai_enforcement,,,,,Kannur,unverified,govt_list,,2026-12-20,
+KL-KNR-0034,KL-KEL-KMVD-50-AICS-13-649,Madayipara,12.0306018,75.2597554,ai_enforcement,,,,,Kannur,unverified,govt_list,,2026-12-20,
+KL-KNR-0035,KL-KEL-KMVD-50-AICS-13-650,Vallithode (Mysore Iritty road),12.0348706,75.7135956,ai_enforcement,,,,,Kannur,unverified,govt_list,,2026-12-20,
+KL-KNR-0036,KL-KEL-KMVD-50-AICS-13-651,Ulikkal (Ulikkal jn Iritty road),12.0377988,75.6654549,ai_enforcement,,,,,Kannur,unverified,govt_list,,2026-12-20,
+KL-KNR-0037,KL-KEL-KMVD-50-AICS-13-652,Ulikkal (Payyavoor Ulikkal jn),12.0405404,75.6608077,ai_enforcement,,,,,Kannur,unverified,govt_list,,2026-12-20,
+KL-KNR-0038,KL-KEL-KMVD-50-AICS-13-653,Manna (Thaliparamba Iritty road),12.0405948,75.3621689,ai_enforcement,,,,,Kannur,unverified,govt_list,,2026-12-20,
+KL-KNR-0039,KL-KEL-KMVD-50-AICS-13-654,"Chiravakku, Thaliparambu (Payyannur Kannur road)",12.04193,75.3557175,ai_enforcement,,,,,Kannur,unverified,govt_list,,2026-12-20,
+KL-KNR-0040,KL-KEL-KMVD-50-AICS-13-655,Sreekandapuram (Thaliparamb Sreekandapuram road),12.0449139,75.5067302,ai_enforcement,,,,,Kannur,unverified,govt_list,,2026-12-20,
+KL-KNR-0041,KL-KEL-KMVD-50-AICS-13-656,Payyavoor (Sreekandapuram Payyavoor road),12.0600183,75.5780667,ai_enforcement,,,,,Kannur,unverified,govt_list,,2026-12-20,
+KL-KNR-0042,KL-KEL-KMVD-50-AICS-13-657,Payyavoor Town,12.0602602,75.5816134,ai_enforcement,,,,,Kannur,unverified,govt_list,,2026-12-20,
+KL-KNR-0043,KL-KEL-KMVD-50-AICS-13-658,"Keloth, Payyannur",12.1003456,75.1959322,ai_enforcement,,,,,Kannur,unverified,govt_list,,2026-12-20,
+KL-KNR-0044,KL-KEL-KMVD-50-AICS-13-659,Sumangali cinemas Payyannur,12.111484,75.2103743,ai_enforcement,,,,,Kannur,unverified,govt_list,,2026-12-20,
+KL-KNR-0045,KL-KEL-KMVD-50-AICS-13-660,Vankulath Vayal,11.920861,75.334701,ai_enforcement,,,,,Kannur,unverified,govt_list,,2026-12-20,
+KL-KNR-0046,KL-KEL-KMVD-50-AICS-13-661,Kannur City Hospital,11.862681,75.36932,ai_enforcement,,,,,Kannur,unverified,govt_list,,2026-12-20,
+KL-KNR-0047,KL-KEL-KMVD-50-AICS-13-662,Alakode,12.18592,75.4661353,ai_enforcement,,,,,Kannur,unverified,govt_list,,2026-12-20,
+KL-KNR-0048,KL-KEL-KMVD-50-AICS-13-663,Cherupuzha,12.2717,75.3607989,ai_enforcement,,,,,Kannur,unverified,govt_list,,2026-12-20,
+KL-KSD-0001,KL-KEL-KMVD-50-AICS-14-664,Thrikkaripur,12.1432324,75.1774622,ai_enforcement,,,,,Kasaragod,unverified,govt_list,,2026-12-20,
+KL-KSD-0002,KL-KEL-KMVD-50-AICS-14-665,Thankayam mukk,12.1439476,75.1823616,ai_enforcement,,,,,Kasaragod,unverified,govt_list,,2026-12-20,
+KL-KSD-0003,KL-KEL-KMVD-50-AICS-14-666,Padanna,12.1777147,75.1469665,ai_enforcement,,,,,Kasaragod,unverified,govt_list,,2026-12-20,
+KL-KSD-0004,KL-KEL-KMVD-50-AICS-14-667,Kalikadavu,12.1902242,75.1690525,ai_enforcement,,,,,Kasaragod,unverified,govt_list,,2026-12-20,
+KL-KSD-0005,KL-KEL-KMVD-50-AICS-14-669,Cheemeni,12.2356857,75.2254634,ai_enforcement,,,,,Kasaragod,unverified,govt_list,,2026-12-20,
+KL-KSD-0006,KL-KEL-KMVD-50-AICS-14-670,Neeleshwaram,12.2555602,75.130433,ai_enforcement,,,,,Kasaragod,unverified,govt_list,,2026-12-20,
+KL-KSD-0007,KL-KEL-KMVD-50-AICS-14-671,Panathur,12.457685,75.353556,ai_enforcement,,,,,Kasaragod,unverified,govt_list,,2026-12-20,
+KL-KSD-0008,KL-KEL-KMVD-50-AICS-14-672,Choyyomkode,12.2877159,75.1920833,ai_enforcement,,,,,Kasaragod,unverified,govt_list,,2026-12-20,
+KL-KSD-0009,KL-KEL-KMVD-50-AICS-14-673,Puthiyakotta,12.3117908,75.0939422,ai_enforcement,,,,,Kasaragod,unverified,govt_list,,2026-12-20,
+KL-KSD-0010,KL-KEL-KMVD-50-AICS-14-676,Athinhal,12.3376623,75.0784931,ai_enforcement,,,,,Kasaragod,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-KSD-0011,KL-KEL-KMVD-50-AICS-14-677,KalanadJn-1,12.451513,75.021879,ai_enforcement,,,,,Kasaragod,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-KSD-0012,KL-KEL-KMVD-50-AICS-14-678,Madiyan,12.3484913,75.0735829,ai_enforcement,,,,,Kasaragod,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-KSD-0013,KL-KEL-KMVD-50-AICS-14-679,Chithari,12.3553907,75.0696797,ai_enforcement,,,,,Kasaragod,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-KSD-0014,KL-KEL-KMVD-50-AICS-14-680,Pallikere,12.3870967,75.0445749,ai_enforcement,,,,,Kasaragod,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-KSD-0015,KL-KEL-KMVD-50-AICS-14-681,Bakel bridge,12.4011767,75.0300701,ai_enforcement,,,,,Kasaragod,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-KSD-0016,KL-KEL-KMVD-50-AICS-14-682,Odayamchal,12.4015902,75.2038907,ai_enforcement,,,,,Kasaragod,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-KSD-0017,KL-KEL-KMVD-50-AICS-14-683,KalanadJn-2,12.449719,75.022649,ai_enforcement,,,,,Kasaragod,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-KSD-0018,KL-KEL-KMVD-50-AICS-14-684,Palakkunnu,12.42277,75.0225784,ai_enforcement,,,,,Kasaragod,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-KSD-0019,KL-KEL-KMVD-50-AICS-14-685,Kundamkuzhi,12.4570792,75.1404915,ai_enforcement,,,,,Kasaragod,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-KSD-0020,KL-KEL-KMVD-50-AICS-14-686,Meleparmba,12.469445,75.0085679,ai_enforcement,,,,,Kasaragod,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-KSD-0021,KL-KEL-KMVD-50-AICS-14-687,Kuttikol,12.4770414,75.2112265,ai_enforcement,,,,,Kasaragod,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-KSD-0022,KL-KEL-KMVD-50-AICS-14-688,"MadiyanJn, Madiyan-Kulomroad",12.350334,75.074037,ai_enforcement,,,,,Kasaragod,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-KSD-0023,KL-KEL-KMVD-50-AICS-14-689,"OldbusstandJn, MGRoad",12.5009051,74.9897368,ai_enforcement,,,,,Kasaragod,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-KSD-0024,KL-KEL-KMVD-50-AICS-14-690,PressclubJn,12.5046935,74.9937654,ai_enforcement,,,,,Kasaragod,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-KSD-0025,KL-KEL-KMVD-50-AICS-14-691,Kottacheri ROB-Beachroad,12.322836,75.081675,ai_enforcement,,,,,Kasaragod,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-KSD-0026,KL-KEL-KMVD-50-AICS-14-692,Bovikanam,12.5073772,75.0951861,ai_enforcement,,,,,Kasaragod,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-KSD-0027,KL-KEL-KMVD-50-AICS-14-693,CherkkalaJn,12.5088862,75.0550834,ai_enforcement,,,,,Kasaragod,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-KSD-0028,KL-KEL-KMVD-50-AICS-14-694,Cherkkala,12.5089245,75.0552162,ai_enforcement,,,,,Kasaragod,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-KSD-0029,KL-KEL-KMVD-50-AICS-14-695,Hosdurg(Puthyakotta),12.31446,75.091357,ai_enforcement,,,,,Kasaragod,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-KSD-0030,KL-KEL-KMVD-50-AICS-14-696,"TBroad, Kanhangad",12.31429,75.091028,ai_enforcement,,,,,Kasaragod,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-KSD-0031,KL-KEL-KMVD-50-AICS-14-697,Ballath(Chammattamvayal Jn),12.320304,75.109091,ai_enforcement,,,,,Kasaragod,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-KSD-0032,KL-KEL-KMVD-50-AICS-14-698,Kottapuram(NileswaramRd),12.249084,75.126109,ai_enforcement,,,,,Kasaragod,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-KSD-0033,KL-KEL-KMVD-50-AICS-14-699,Mulleria,12.5482735,75.1652015,ai_enforcement,,,,,Kasaragod,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-KSD-0034,KL-KEL-KMVD-50-AICS-14-700,Nadakkav-UdinarRd,12.160854,75.171329,ai_enforcement,,,,,Kasaragod,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-KSD-0035,KL-KEL-KMVD-50-AICS-14-701,Seethangoli,12.5872377,75.0016783,ai_enforcement,,,,,Kasaragod,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-KSD-0036,KL-KEL-KMVD-50-AICS-14-702,Badiadka2,12.5889549,75.0735903,ai_enforcement,,,,,Kasaragod,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-KSD-0037,KL-KEL-KMVD-50-AICS-14-703,Badiadka1,12.5915258,75.0727518,ai_enforcement,,,,,Kasaragod,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-KSD-0038,KL-KEL-KMVD-50-AICS-14-704,Kumbla2,12.5927136,74.9465324,ai_enforcement,,,,,Kasaragod,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-KSD-0039,KL-KEL-KMVD-50-AICS-14-705,Kumbla1,12.5928533,74.9457975,ai_enforcement,,,,,Kasaragod,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-KSD-0040,KL-KEL-KMVD-50-AICS-14-706,Bandiyod,12.640146,74.929356,ai_enforcement,,,,,Kasaragod,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-KSD-0041,KL-KEL-KMVD-50-AICS-14-707,"Uppala-BekurRoad, Kaikumba",12.664898,74.921597,ai_enforcement,,,,,Kasaragod,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-KSD-0042,KL-KEL-KMVD-50-AICS-14-708,Perla,12.637022,75.102964,ai_enforcement,,,,,Kasaragod,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-KSD-0043,KL-KEL-KMVD-50-AICS-14-709,Hosangadi,12.7058917,74.9051556,ai_enforcement,,,,,Kasaragod,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
+KL-KSD-0044,KL-KEL-KMVD-50-AICS-14-710,Bandadka,12.498763,75.267684,ai_enforcement,,,,,Kasaragod,unverified,govt_list,,2026-12-20,Recovered from damaged text extraction; check name spelling and spacing
