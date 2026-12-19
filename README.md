@@ -1,6 +1,11 @@
-# Speedcams Kerala
+<div align="center">
+
+<img width="993" height="322" alt="image" src="https://github.com/user-attachments/assets/9faa3fe3-c688-490d-9b36-909da7085608" />
+
+<h1> Speedcams Kerala </h1>
  
 An open source dataset of AI camera locations in Kerala, India.
+</div>
  
 ## What is this project?
 This is an open source dataset of AI enforcement cameras around Kerala, started by me ([@rohankishore](https://github.com/rohankishore)) and open to contributions from people across the state. The aim is to build a more aware driving culture across God's Own Country, and to help drivers know where enforcement happens.
