@@ -1,0 +1,466 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.1287226,
+          8.3150151
+        ]
+      },
+      "properties": {
+        "id": "KL-TVM-0001",
+        "official_id": "KL-KEL-KMVD-50-AICS-01-1",
+        "name": "Parassala",
+        "type": "ai_enforcement",
+        "district": "Thiruvananthapuram",
+        "status": "unverified",
+        "source": "govt_list",
+        "last_verified": "2026-12-20"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.0641614,
+          8.3254417
+        ]
+      },
+      "properties": {
+        "id": "KL-TVM-0002",
+        "official_id": "KL-KEL-KMVD-50-AICS-01-2",
+        "name": "Pambukala",
+        "type": "ai_enforcement",
+        "district": "Thiruvananthapuram",
+        "status": "unverified",
+        "source": "govt_list",
+        "last_verified": "2026-12-20"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.980877,
+          8.3998494
+        ]
+      },
+      "properties": {
+        "id": "KL-TVM-0003",
+        "official_id": "KL-KEL-KMVD-50-AICS-01-3",
+        "name": "Kovalam Jn",
+        "type": "ai_enforcement",
+        "district": "Thiruvananthapuram",
+        "status": "unverified",
+        "source": "govt_list",
+        "last_verified": "2026-12-20"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.0794932,
+          8.4078907
+        ]
+      },
+      "properties": {
+        "id": "KL-TVM-0004",
+        "official_id": "KL-KEL-KMVD-50-AICS-01-4",
+        "name": "Neyyattinkara_2",
+        "type": "ai_enforcement",
+        "district": "Thiruvananthapuram",
+        "status": "unverified",
+        "source": "govt_list",
+        "last_verified": "2026-12-20"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.0792108,
+          8.4080435
+        ]
+      },
+      "properties": {
+        "id": "KL-TVM-0005",
+        "official_id": "KL-KEL-KMVD-50-AICS-01-5",
+        "name": "Neyyattinkara_1",
+        "type": "ai_enforcement",
+        "district": "Thiruvananthapuram",
+        "status": "unverified",
+        "source": "govt_list",
+        "last_verified": "2026-12-20"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.0803191,
+          8.4167193
+        ]
+      },
+      "properties": {
+        "id": "KL-TVM-0006",
+        "official_id": "KL-KEL-KMVD-50-AICS-01-6",
+        "name": "Thozhukkal",
+        "type": "ai_enforcement",
+        "district": "Thiruvananthapuram",
+        "status": "unverified",
+        "source": "govt_list",
+        "last_verified": "2026-12-20"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.038985,
+          8.4263583
+        ]
+      },
+      "properties": {
+        "id": "KL-TVM-0007",
+        "official_id": "KL-KEL-KMVD-50-AICS-01-7",
+        "name": "Balaramapuram_1",
+        "type": "ai_enforcement",
+        "district": "Thiruvananthapuram",
+        "status": "unverified",
+        "source": "govt_list",
+        "last_verified": "2026-12-20"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.0395764,
+          8.4271586
+        ]
+      },
+      "properties": {
+        "id": "KL-TVM-0008",
+        "official_id": "KL-KEL-KMVD-50-AICS-01-8",
+        "name": "Balaramapuram_2",
+        "type": "ai_enforcement",
+        "district": "Thiruvananthapuram",
+        "status": "unverified",
+        "source": "govt_list",
+        "last_verified": "2026-12-20"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.0173221,
+          8.4431159
+        ]
+      },
+      "properties": {
+        "id": "KL-TVM-0009",
+        "official_id": "KL-KEL-KMVD-50-AICS-01-9",
+        "name": "Pallichal Jn",
+        "type": "ai_enforcement",
+        "district": "Thiruvananthapuram",
+        "status": "unverified",
+        "source": "govt_list",
+        "last_verified": "2026-12-20"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9524799,
+          8.4431921
+        ]
+      },
+      "properties": {
+        "id": "KL-TVM-0010",
+        "official_id": "KL-KEL-KMVD-50-AICS-01-10",
+        "name": "Thiruvallom",
+        "type": "ai_enforcement",
+        "district": "Thiruvananthapuram",
+        "status": "unverified",
+        "source": "govt_list",
+        "last_verified": "2026-12-20"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9470077,
+          8.4516364
+        ]
+      },
+      "properties": {
+        "id": "KL-TVM-0011",
+        "official_id": "KL-KEL-KMVD-50-AICS-01-11",
+        "name": "Kumarichantha",
+        "type": "ai_enforcement",
+        "district": "Thiruvananthapuram",
+        "status": "unverified",
+        "source": "govt_list",
+        "last_verified": "2026-12-20"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9973992,
+          8.4590336
+        ]
+      },
+      "properties": {
+        "id": "KL-TVM-0012",
+        "official_id": "KL-KEL-KMVD-50-AICS-01-12",
+        "name": "Vellayani Jn",
+        "type": "ai_enforcement",
+        "district": "Thiruvananthapuram",
+        "status": "unverified",
+        "source": "govt_list",
+        "last_verified": "2026-12-20"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9974916,
+          8.4590994
+        ]
+      },
+      "properties": {
+        "id": "KL-TVM-0013",
+        "official_id": "KL-KEL-KMVD-50-AICS-01-13",
+        "name": "Vellayani Jn_2",
+        "type": "ai_enforcement",
+        "district": "Thiruvananthapuram",
+        "status": "unverified",
+        "source": "govt_list",
+        "last_verified": "2026-12-20"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9481288,
+          8.4719437
+        ]
+      },
+      "properties": {
+        "id": "KL-TVM-0014",
+        "official_id": "KL-KEL-KMVD-50-AICS-01-14",
+        "name": "Manacaud Jn",
+        "type": "ai_enforcement",
+        "district": "Thiruvananthapuram",
+        "status": "unverified",
+        "source": "govt_list",
+        "last_verified": "2026-12-20"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.935144,
+          8.4805714
+        ]
+      },
+      "properties": {
+        "id": "KL-TVM-0015",
+        "official_id": "KL-KEL-KMVD-50-AICS-01-15",
+        "name": "Eenjakkal_1",
+        "type": "ai_enforcement",
+        "district": "Thiruvananthapuram",
+        "status": "unverified",
+        "source": "govt_list",
+        "last_verified": "2026-12-20"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9359144,
+          8.4807817
+        ]
+      },
+      "properties": {
+        "id": "KL-TVM-0016",
+        "official_id": "KL-KEL-KMVD-50-AICS-01-16",
+        "name": "Eenjakkal_2",
+        "type": "ai_enforcement",
+        "district": "Thiruvananthapuram",
+        "status": "unverified",
+        "source": "govt_list",
+        "last_verified": "2026-12-20"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9595876,
+          8.4813394
+        ]
+      },
+      "properties": {
+        "id": "KL-TVM-0017",
+        "official_id": "KL-KEL-KMVD-50-AICS-01-17",
+        "name": "Killipalam, near PRS hospital",
+        "type": "ai_enforcement",
+        "district": "Thiruvananthapuram",
+        "status": "unverified",
+        "source": "govt_list",
+        "last_verified": "2026-12-20"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9582123,
+          8.4815023
+        ]
+      },
+      "properties": {
+        "id": "KL-TVM-0018",
+        "official_id": "KL-KEL-KMVD-50-AICS-01-18",
+        "name": "Killipalam",
+        "type": "ai_enforcement",
+        "district": "Thiruvananthapuram",
+        "status": "unverified",
+        "source": "govt_list",
+        "last_verified": "2026-12-20"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.952989,
+          8.4849944
+        ]
+      },
+      "properties": {
+        "id": "KL-TVM-0019",
+        "official_id": "KL-KEL-KMVD-50-AICS-01-19",
+        "name": "Power house road",
+        "type": "ai_enforcement",
+        "district": "Thiruvananthapuram",
+        "status": "unverified",
+        "source": "govt_list",
+        "last_verified": "2026-12-20",
+        "notes": "Row highlighted red in the source table; meaning unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9478151,
+          8.485964
+        ]
+      },
+      "properties": {
+        "id": "KL-TVM-0020",
+        "official_id": "KL-KEL-KMVD-50-AICS-01-20",
+        "name": "East fort stretch",
+        "type": "ai_enforcement",
+        "district": "Thiruvananthapuram",
+        "status": "unverified",
+        "source": "govt_list",
+        "last_verified": "2026-12-20"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9521384,
+          8.4870139
+        ]
+      },
+      "properties": {
+        "id": "KL-TVM-0021",
+        "official_id": "KL-KEL-KMVD-50-AICS-01-21",
+        "name": "Thambanoor",
+        "type": "ai_enforcement",
+        "district": "Thiruvananthapuram",
+        "status": "unverified",
+        "source": "govt_list",
+        "last_verified": "2026-12-20"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.0364776,
+          8.4875062
+        ]
+      },
+      "properties": {
+        "id": "KL-TVM-0022",
+        "official_id": "KL-KEL-KMVD-50-AICS-01-22",
+        "name": "Malayinkeezh",
+        "type": "ai_enforcement",
+        "district": "Thiruvananthapuram",
+        "status": "unverified",
+        "source": "govt_list",
+        "last_verified": "2026-12-20"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9401949,
+          8.4895629
+        ]
+      },
+      "properties": {
+        "id": "KL-TVM-0023",
+        "official_id": "KL-KEL-KMVD-50-AICS-01-23",
+        "name": "Kaithamukk",
+        "type": "ai_enforcement",
+        "district": "Thiruvananthapuram",
+        "status": "unverified",
+        "source": "govt_list",
+        "last_verified": "2026-12-20"
+      }
+    }
+  ]
+}
