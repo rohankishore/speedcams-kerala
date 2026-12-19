@@ -1,7 +1,7 @@
 # Speedcams Kerala
-
+ 
 An open source dataset of AI camera locations in Kerala, India.
-
+ 
 ## What is this project?
 This is an open source dataset of AI enforcement cameras around Kerala, started by me ([@rohankishore](https://github.com/rohankishore)) and open to contributions from people across the state. The aim is to build a more aware driving culture across God's Own Country, and to help drivers know where enforcement happens.
 
@@ -64,3 +64,4 @@ This project is NOT related to the MVD or any governmental authority in Kerala. 
 ## License
 - Dataset: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Use it however you want, but please credit "Speedcams Kerala" and [@rohankishore](https://github.com/rohankishore).
 - Code (scripts): MIT, see [LICENSE](LICENSE).
+ 
